@@ -1,0 +1,638 @@
+08:52:44 | INFO     | Starting in mode: OKX
+08:52:44 | INFO     | [OKX] Starting trading loop
+08:52:44 | INFO     | OKX: running in TESTNET mode
+08:52:44 | INFO     | [TEST MODE] TradeExecutor running in TEST MODE — no real orders will be placed | Starting balance: $1000.00
+08:52:44 | INFO     | [OKX] Loop interval: 10s | Testnet: True | Mode: TEST (no real orders)
+08:52:48 | DEBUG    | Heat=0.220 | Edge=0.220 | Dir=LONG | ema_momentum=0.50 rsi_reversion=-0.02 orderbook_imbalance=0.50 volume_delta=0.46 volatility_regime=0.50 funding_rate=1.00
+08:52:48 | INFO     | [TEST] Price=$71,727.90 | Heat=+0.2201 | Edge=0.2201 | LONG | Balance=$1000.00 | Signals: ema=+0.50 rsi=-0.02 orderbook=+0.50 volume=+0.46 volatility=+0.50 funding=+1.00
+08:52:48 | ERROR    | Failed to fetch start-of-day balance: okx requires "apiKey" credential
+08:52:48 | WARNING  | Day-start balance is zero, cannot evaluate drawdown
+08:52:48 | DEBUG    | Leverage: 7x (edge=0.220)
+08:52:48 | DEBUG    | Size: 0.0976 BTC | risk=$3.00 | stop_dist=$30.74
+08:52:48 | INFO     | [TEST] ▶ OPEN BUY | entry=$71,742.25 | size=0.0976 BTC | lev=7x | SL=$71,711.50 TP=$71,788.40 | heat=+0.2201 edge=0.2201 | balance=$1000.00
+08:52:48 | DEBUG    | [TEST] Signals at entry: ema_momentum=+0.501 | rsi_reversion=-0.022 | orderbook_imbalance=+0.497 | volume_delta=+0.464 | volatility_regime=+0.500 | funding_rate=+1.000
+08:52:48 | DEBUG    | [Wolf] Trade opened: trade-20260408085248-okx
+08:52:59 | DEBUG    | Heat=0.403 | Edge=0.403 | Dir=LONG | ema_momentum=0.50 rsi_reversion=-0.03 orderbook_imbalance=0.99 volume_delta=0.50 volatility_regime=0.50 funding_rate=1.00
+08:52:59 | INFO     | [TEST] Price=$71,735.00 | Heat=+0.4034 | Edge=0.4034 | LONG | Balance=$1000.00 | Signals: ema=+0.50 rsi=-0.03 orderbook=+0.99 volume=+0.50 volatility=+0.50 funding=+1.00
+08:52:59 | DEBUG    | [TEST] HOLDING LONG | entry=$71,742.25 current=$71,735.00 | unrealised PnL: -0.07% | SL=$71,711.50 TP=$71,788.40 | edge=0.403
+08:53:10 | DEBUG    | Heat=0.392 | Edge=0.392 | Dir=LONG | ema_momentum=0.50 rsi_reversion=-0.02 orderbook_imbalance=0.25 volume_delta=0.30 volatility_regime=0.30 funding_rate=1.00
+08:53:10 | INFO     | [TEST] Price=$71,728.10 | Heat=+0.3916 | Edge=0.3916 | LONG | Balance=$1000.00 | Signals: ema=+0.50 rsi=-0.02 orderbook=+0.25 volume=+0.30 volatility=+0.30 funding=+1.00
+08:53:10 | DEBUG    | [TEST] HOLDING LONG | entry=$71,742.25 current=$71,728.10 | unrealised PnL: -0.14% | SL=$71,711.50 TP=$71,788.40 | edge=0.392
+08:53:21 | DEBUG    | Heat=0.306 | Edge=0.306 | Dir=LONG | ema_momentum=0.50 rsi_reversion=-0.02 orderbook_imbalance=-0.41 volume_delta=0.30 volatility_regime=0.30 funding_rate=1.00
+08:53:21 | INFO     | [TEST] Price=$71,728.10 | Heat=+0.3063 | Edge=0.3063 | LONG | Balance=$1000.00 | Signals: ema=+0.50 rsi=-0.02 orderbook=-0.41 volume=+0.30 volatility=+0.30 funding=+1.00
+08:53:21 | DEBUG    | [TEST] HOLDING LONG | entry=$71,742.25 current=$71,728.10 | unrealised PnL: -0.14% | SL=$71,711.50 TP=$71,788.40 | edge=0.306
+08:53:32 | DEBUG    | Heat=0.189 | Edge=0.189 | Dir=LONG | ema_momentum=0.50 rsi_reversion=-0.02 orderbook_imbalance=-1.00 volume_delta=0.30 volatility_regime=0.30 funding_rate=1.00
+08:53:32 | INFO     | [TEST] Price=$71,715.60 | Heat=+0.1892 | Edge=0.1892 | LONG | Balance=$1000.00 | Signals: ema=+0.50 rsi=-0.02 orderbook=-1.00 volume=+0.30 volatility=+0.30 funding=+1.00
+08:53:32 | DEBUG    | [TEST] HOLDING LONG | entry=$71,742.25 current=$71,715.60 | unrealised PnL: -0.26% | SL=$71,711.50 TP=$71,788.40 | edge=0.189
+08:53:44 | DEBUG    | Heat=0.295 | Edge=0.295 | Dir=LONG | ema_momentum=0.50 rsi_reversion=0.00 orderbook_imbalance=0.33 volume_delta=0.41 volatility_regime=0.30 funding_rate=1.00
+08:53:44 | INFO     | [TEST] Price=$71,710.40 | Heat=+0.2950 | Edge=0.2950 | LONG | Balance=$1000.00 | Signals: ema=+0.50 rsi=+0.00 orderbook=+0.33 volume=+0.41 volatility=+0.30 funding=+1.00
+08:53:44 | INFO     | [TEST] ✗ STOP LOSS HIT | price=$71,710.40 crossed SL=$71,711.50
+08:53:44 | INFO     | [TEST] ■ CLOSE LONG (stop_loss) | entry=$71,742.25 → exit=$71,711.50 | PnL=-0.30% (-3.00 USD) | balance=$997.00 | session: 0W/1L (0% WR) total=-0.3%
+08:53:44 | INFO     | [Wolf] Trade logged: trade-20260408085248-okx | BUY BTC/USDT:USDT | exit=stop_loss | -3.00 USD | dur=55s
+08:53:44 | INFO     | Trade #1 PnL: -2.9999 | Session PnL: -2.9999
+08:53:55 | DEBUG    | Heat=0.211 | Edge=0.211 | Dir=LONG | ema_momentum=-0.20 rsi_reversion=0.03 orderbook_imbalance=-0.40 volume_delta=0.42 volatility_regime=0.50 funding_rate=1.00
+08:53:55 | INFO     | [TEST] Price=$71,701.20 | Heat=+0.2108 | Edge=0.2108 | LONG | Balance=$997.00 | Signals: ema=-0.20 rsi=+0.03 orderbook=-0.40 volume=+0.42 volatility=+0.50 funding=+1.00
+08:53:55 | WARNING  | Day-start balance is zero, cannot evaluate drawdown
+08:53:55 | DEBUG    | Leverage: 6x (edge=0.211)
+08:53:55 | DEBUG    | Size: 0.0834 BTC | risk=$2.99 | stop_dist=$35.85
+08:53:55 | INFO     | [TEST] ▶ OPEN BUY | entry=$71,715.54 | size=0.0834 BTC | lev=6x | SL=$71,679.70 TP=$71,769.30 | heat=+0.2108 edge=0.2108 | balance=$997.00
+08:53:55 | DEBUG    | [TEST] Signals at entry: ema_momentum=-0.201 | rsi_reversion=+0.026 | orderbook_imbalance=-0.401 | volume_delta=+0.424 | volatility_regime=+0.500 | funding_rate=+1.000
+08:53:55 | DEBUG    | [Wolf] Trade opened: trade-20260408085355-okx
+08:54:06 | DEBUG    | Heat=0.246 | Edge=0.246 | Dir=LONG | ema_momentum=-0.20 rsi_reversion=0.02 orderbook_imbalance=0.52 volume_delta=0.18 volatility_regime=0.30 funding_rate=1.00
+08:54:06 | INFO     | [TEST] Price=$71,706.20 | Heat=+0.2462 | Edge=0.2462 | LONG | Balance=$997.00 | Signals: ema=-0.20 rsi=+0.02 orderbook=+0.52 volume=+0.18 volatility=+0.30 funding=+1.00
+08:54:06 | DEBUG    | [TEST] HOLDING LONG | entry=$71,715.54 current=$71,706.20 | unrealised PnL: -0.08% | SL=$71,679.70 TP=$71,769.30 | edge=0.246
+08:54:17 | DEBUG    | Heat=0.217 | Edge=0.217 | Dir=LONG | ema_momentum=-0.20 rsi_reversion=0.02 orderbook_imbalance=0.06 volume_delta=0.25 volatility_regime=0.30 funding_rate=1.00
+08:54:17 | INFO     | [TEST] Price=$71,705.70 | Heat=+0.2175 | Edge=0.2175 | LONG | Balance=$997.00 | Signals: ema=-0.20 rsi=+0.02 orderbook=+0.06 volume=+0.25 volatility=+0.30 funding=+1.00
+08:54:17 | DEBUG    | [TEST] HOLDING LONG | entry=$71,715.54 current=$71,705.70 | unrealised PnL: -0.08% | SL=$71,679.70 TP=$71,769.30 | edge=0.217
+08:54:28 | DEBUG    | Heat=0.224 | Edge=0.224 | Dir=LONG | ema_momentum=-0.20 rsi_reversion=0.02 orderbook_imbalance=0.25 volume_delta=0.25 volatility_regime=0.30 funding_rate=1.00
+08:54:28 | INFO     | [TEST] Price=$71,705.70 | Heat=+0.2241 | Edge=0.2241 | LONG | Balance=$997.00 | Signals: ema=-0.20 rsi=+0.02 orderbook=+0.25 volume=+0.25 volatility=+0.30 funding=+1.00
+08:54:28 | DEBUG    | [TEST] HOLDING LONG | entry=$71,715.54 current=$71,705.70 | unrealised PnL: -0.08% | SL=$71,679.70 TP=$71,769.30 | edge=0.224
+08:54:39 | DEBUG    | Heat=0.182 | Edge=0.182 | Dir=LONG | ema_momentum=-0.20 rsi_reversion=0.01 orderbook_imbalance=-0.13 volume_delta=0.25 volatility_regime=0.30 funding_rate=1.00
+08:54:39 | INFO     | [TEST] Price=$71,708.50 | Heat=+0.1823 | Edge=0.1823 | LONG | Balance=$997.00 | Signals: ema=-0.20 rsi=+0.01 orderbook=-0.13 volume=+0.25 volatility=+0.30 funding=+1.00
+08:54:39 | DEBUG    | [TEST] HOLDING LONG | entry=$71,715.54 current=$71,708.50 | unrealised PnL: -0.06% | SL=$71,679.70 TP=$71,769.30 | edge=0.182
+08:54:51 | DEBUG    | Heat=0.294 | Edge=0.294 | Dir=LONG | ema_momentum=-0.20 rsi_reversion=0.01 orderbook_imbalance=1.00 volume_delta=0.25 volatility_regime=0.30 funding_rate=1.00
+08:54:51 | INFO     | [TEST] Price=$71,708.50 | Heat=+0.2944 | Edge=0.2944 | LONG | Balance=$997.00 | Signals: ema=-0.20 rsi=+0.01 orderbook=+1.00 volume=+0.25 volatility=+0.30 funding=+1.00
+08:54:51 | DEBUG    | [TEST] HOLDING LONG | entry=$71,715.54 current=$71,708.50 | unrealised PnL: -0.06% | SL=$71,679.70 TP=$71,769.30 | edge=0.294
+08:55:02 | DEBUG    | Heat=0.296 | Edge=0.296 | Dir=LONG | ema_momentum=-0.20 rsi_reversion=0.01 orderbook_imbalance=0.50 volume_delta=0.25 volatility_regime=0.30 funding_rate=1.00
+08:55:02 | INFO     | [TEST] Price=$71,713.40 | Heat=+0.2960 | Edge=0.2960 | LONG | Balance=$997.00 | Signals: ema=-0.20 rsi=+0.01 orderbook=+0.50 volume=+0.25 volatility=+0.30 funding=+1.00
+08:55:02 | DEBUG    | [TEST] HOLDING LONG | entry=$71,715.54 current=$71,713.40 | unrealised PnL: -0.02% | SL=$71,679.70 TP=$71,769.30 | edge=0.296
+08:55:13 | DEBUG    | Heat=0.315 | Edge=0.315 | Dir=LONG | ema_momentum=0.50 rsi_reversion=-0.02 orderbook_imbalance=0.18 volume_delta=0.20 volatility_regime=0.30 funding_rate=1.00
+08:55:13 | INFO     | [TEST] Price=$71,727.00 | Heat=+0.3147 | Edge=0.3147 | LONG | Balance=$997.00 | Signals: ema=+0.50 rsi=-0.02 orderbook=+0.18 volume=+0.20 volatility=+0.30 funding=+1.00
+08:55:13 | DEBUG    | [TEST] HOLDING LONG | entry=$71,715.54 current=$71,727.00 | unrealised PnL: +0.10% | SL=$71,679.70 TP=$71,769.30 | edge=0.315
+08:55:24 | DEBUG    | Heat=0.353 | Edge=0.353 | Dir=LONG | ema_momentum=0.50 rsi_reversion=-0.03 orderbook_imbalance=0.39 volume_delta=0.23 volatility_regime=0.30 funding_rate=1.00
+08:55:24 | INFO     | [TEST] Price=$71,734.40 | Heat=+0.3527 | Edge=0.3527 | LONG | Balance=$997.00 | Signals: ema=+0.50 rsi=-0.03 orderbook=+0.39 volume=+0.23 volatility=+0.30 funding=+1.00
+08:55:24 | DEBUG    | [TEST] HOLDING LONG | entry=$71,715.54 current=$71,734.40 | unrealised PnL: +0.16% | SL=$71,679.70 TP=$71,769.30 | edge=0.353
+08:55:35 | DEBUG    | Heat=0.450 | Edge=0.450 | Dir=LONG | ema_momentum=0.50 rsi_reversion=-0.04 orderbook_imbalance=1.00 volume_delta=0.27 volatility_regime=0.30 funding_rate=1.00
+08:55:35 | INFO     | [TEST] Price=$71,749.10 | Heat=+0.4500 | Edge=0.4500 | LONG | Balance=$997.00 | Signals: ema=+0.50 rsi=-0.04 orderbook=+1.00 volume=+0.27 volatility=+0.30 funding=+1.00
+08:55:35 | DEBUG    | [TEST] HOLDING LONG | entry=$71,715.54 current=$71,749.10 | unrealised PnL: +0.28% | SL=$71,679.70 TP=$71,769.30 | edge=0.450
+08:55:47 | DEBUG    | Heat=0.335 | Edge=0.335 | Dir=LONG | ema_momentum=0.50 rsi_reversion=-0.03 orderbook_imbalance=-0.49 volume_delta=0.39 volatility_regime=0.30 funding_rate=1.00
+08:55:47 | INFO     | [TEST] Price=$71,734.90 | Heat=+0.3353 | Edge=0.3353 | LONG | Balance=$997.00 | Signals: ema=+0.50 rsi=-0.03 orderbook=-0.49 volume=+0.39 volatility=+0.30 funding=+1.00
+08:55:47 | DEBUG    | [TEST] HOLDING LONG | entry=$71,715.54 current=$71,734.90 | unrealised PnL: +0.16% | SL=$71,679.70 TP=$71,769.30 | edge=0.335
+08:55:58 | DEBUG    | Heat=0.398 | Edge=0.398 | Dir=LONG | ema_momentum=0.50 rsi_reversion=-0.04 orderbook_imbalance=0.53 volume_delta=0.42 volatility_regime=0.30 funding_rate=1.00
+08:55:58 | INFO     | [TEST] Price=$71,739.10 | Heat=+0.3980 | Edge=0.3980 | LONG | Balance=$997.00 | Signals: ema=+0.50 rsi=-0.04 orderbook=+0.53 volume=+0.42 volatility=+0.30 funding=+1.00
+08:55:58 | DEBUG    | [TEST] HOLDING LONG | entry=$71,715.54 current=$71,739.10 | unrealised PnL: +0.20% | SL=$71,679.70 TP=$71,769.30 | edge=0.398
+08:56:09 | DEBUG    | Heat=0.406 | Edge=0.406 | Dir=LONG | ema_momentum=0.51 rsi_reversion=-0.03 orderbook_imbalance=0.51 volume_delta=0.16 volatility_regime=0.30 funding_rate=1.00
+08:56:09 | INFO     | [TEST] Price=$71,732.00 | Heat=+0.4064 | Edge=0.4064 | LONG | Balance=$997.00 | Signals: ema=+0.51 rsi=-0.03 orderbook=+0.51 volume=+0.16 volatility=+0.30 funding=+1.00
+08:56:09 | DEBUG    | [TEST] HOLDING LONG | entry=$71,715.54 current=$71,732.00 | unrealised PnL: +0.14% | SL=$71,679.70 TP=$71,769.30 | edge=0.406
+08:56:20 | DEBUG    | Heat=0.371 | Edge=0.371 | Dir=LONG | ema_momentum=0.50 rsi_reversion=-0.01 orderbook_imbalance=0.17 volume_delta=0.15 volatility_regime=0.30 funding_rate=1.00
+08:56:20 | INFO     | [TEST] Price=$71,726.20 | Heat=+0.3710 | Edge=0.3710 | LONG | Balance=$997.00 | Signals: ema=+0.50 rsi=-0.01 orderbook=+0.17 volume=+0.15 volatility=+0.30 funding=+1.00
+08:56:20 | DEBUG    | [TEST] HOLDING LONG | entry=$71,715.54 current=$71,726.20 | unrealised PnL: +0.09% | SL=$71,679.70 TP=$71,769.30 | edge=0.371
+08:56:31 | DEBUG    | Heat=0.337 | Edge=0.337 | Dir=LONG | ema_momentum=0.51 rsi_reversion=-0.06 orderbook_imbalance=-0.12 volume_delta=0.40 volatility_regime=0.30 funding_rate=1.00
+08:56:31 | INFO     | [TEST] Price=$71,751.50 | Heat=+0.3368 | Edge=0.3368 | LONG | Balance=$997.00 | Signals: ema=+0.51 rsi=-0.06 orderbook=-0.12 volume=+0.40 volatility=+0.30 funding=+1.00
+08:56:31 | DEBUG    | [TEST] HOLDING LONG | entry=$71,715.54 current=$71,751.50 | unrealised PnL: +0.30% | SL=$71,679.70 TP=$71,769.30 | edge=0.337
+08:56:42 | DEBUG    | Heat=0.326 | Edge=0.326 | Dir=LONG | ema_momentum=0.51 rsi_reversion=-0.08 orderbook_imbalance=-0.18 volume_delta=0.52 volatility_regime=0.50 funding_rate=1.00
+08:56:42 | INFO     | [TEST] Price=$71,757.20 | Heat=+0.3264 | Edge=0.3264 | LONG | Balance=$997.00 | Signals: ema=+0.51 rsi=-0.08 orderbook=-0.18 volume=+0.52 volatility=+0.50 funding=+1.00
+08:56:42 | DEBUG    | [TEST] HOLDING LONG | entry=$71,715.54 current=$71,757.20 | unrealised PnL: +0.35% | SL=$71,679.70 TP=$71,769.30 | edge=0.326
+08:56:53 | DEBUG    | Heat=0.459 | Edge=0.459 | Dir=LONG | ema_momentum=0.51 rsi_reversion=-0.08 orderbook_imbalance=0.95 volume_delta=0.55 volatility_regime=0.50 funding_rate=1.00
+08:56:53 | INFO     | [TEST] Price=$71,763.40 | Heat=+0.4593 | Edge=0.4593 | LONG | Balance=$997.00 | Signals: ema=+0.51 rsi=-0.08 orderbook=+0.95 volume=+0.55 volatility=+0.50 funding=+1.00
+08:56:53 | DEBUG    | [TEST] HOLDING LONG | entry=$71,715.54 current=$71,763.40 | unrealised PnL: +0.40% | SL=$71,679.70 TP=$71,769.30 | edge=0.459
+08:57:05 | DEBUG    | Heat=0.320 | Edge=0.320 | Dir=LONG | ema_momentum=0.52 rsi_reversion=-0.07 orderbook_imbalance=-0.58 volume_delta=0.23 volatility_regime=0.50 funding_rate=1.00
+08:57:05 | INFO     | [TEST] Price=$71,760.00 | Heat=+0.3199 | Edge=0.3199 | LONG | Balance=$997.00 | Signals: ema=+0.52 rsi=-0.07 orderbook=-0.58 volume=+0.23 volatility=+0.50 funding=+1.00
+08:57:05 | DEBUG    | [TEST] HOLDING LONG | entry=$71,715.54 current=$71,760.00 | unrealised PnL: +0.37% | SL=$71,679.70 TP=$71,769.30 | edge=0.320
+08:57:16 | DEBUG    | Heat=0.378 | Edge=0.378 | Dir=LONG | ema_momentum=0.52 rsi_reversion=-0.07 orderbook_imbalance=0.54 volume_delta=0.23 volatility_regime=0.50 funding_rate=1.00
+08:57:16 | INFO     | [TEST] Price=$71,759.90 | Heat=+0.3783 | Edge=0.3783 | LONG | Balance=$997.00 | Signals: ema=+0.52 rsi=-0.07 orderbook=+0.54 volume=+0.23 volatility=+0.50 funding=+1.00
+08:57:16 | DEBUG    | [TEST] HOLDING LONG | entry=$71,715.54 current=$71,759.90 | unrealised PnL: +0.37% | SL=$71,679.70 TP=$71,769.30 | edge=0.378
+08:57:27 | DEBUG    | Heat=0.417 | Edge=0.417 | Dir=LONG | ema_momentum=0.52 rsi_reversion=-0.07 orderbook_imbalance=0.56 volume_delta=0.27 volatility_regime=0.50 funding_rate=1.00
+08:57:27 | INFO     | [TEST] Price=$71,755.80 | Heat=+0.4168 | Edge=0.4168 | LONG | Balance=$997.00 | Signals: ema=+0.52 rsi=-0.07 orderbook=+0.56 volume=+0.27 volatility=+0.50 funding=+1.00
+08:57:27 | DEBUG    | [TEST] HOLDING LONG | entry=$71,715.54 current=$71,755.80 | unrealised PnL: +0.34% | SL=$71,679.70 TP=$71,769.30 | edge=0.417
+08:57:38 | DEBUG    | Heat=0.359 | Edge=0.359 | Dir=LONG | ema_momentum=0.51 rsi_reversion=-0.06 orderbook_imbalance=-0.07 volume_delta=0.23 volatility_regime=0.50 funding_rate=1.00
+08:57:38 | INFO     | [TEST] Price=$71,755.70 | Heat=+0.3588 | Edge=0.3588 | LONG | Balance=$997.00 | Signals: ema=+0.51 rsi=-0.06 orderbook=-0.07 volume=+0.23 volatility=+0.50 funding=+1.00
+08:57:38 | DEBUG    | [TEST] HOLDING LONG | entry=$71,715.54 current=$71,755.70 | unrealised PnL: +0.34% | SL=$71,679.70 TP=$71,769.30 | edge=0.359
+08:57:49 | DEBUG    | Heat=0.410 | Edge=0.410 | Dir=LONG | ema_momentum=0.52 rsi_reversion=-0.09 orderbook_imbalance=0.49 volume_delta=0.42 volatility_regime=0.50 funding_rate=1.00
+08:57:49 | INFO     | [TEST] Price=$71,778.70 | Heat=+0.4102 | Edge=0.4102 | LONG | Balance=$997.00 | Signals: ema=+0.52 rsi=-0.09 orderbook=+0.49 volume=+0.42 volatility=+0.50 funding=+1.00
+08:57:49 | INFO     | [TEST] ✓ TAKE PROFIT HIT | price=$71,778.70 crossed TP=$71,769.30
+08:57:49 | INFO     | [TEST] ■ CLOSE LONG (take_profit) | entry=$71,715.54 → exit=$71,769.30 | PnL=+0.45% (+4.48 USD) | balance=$1001.48 | session: 1W/1L (50% WR) total=+0.1%
+08:57:49 | INFO     | [Wolf] Trade logged: trade-20260408085355-okx | BUY BTC/USDT:USDT | exit=take_profit | +4.48 USD | dur=234s
+08:57:49 | INFO     | Trade #2 PnL: +4.4843 | Session PnL: +1.4844
+08:58:01 | DEBUG    | Heat=0.495 | Edge=0.495 | Dir=LONG | ema_momentum=0.52 rsi_reversion=-0.11 orderbook_imbalance=0.95 volume_delta=0.45 volatility_regime=0.50 funding_rate=1.00
+08:58:01 | INFO     | [TEST] Price=$71,781.10 | Heat=+0.4951 | Edge=0.4951 | LONG | Balance=$1001.48 | Signals: ema=+0.52 rsi=-0.11 orderbook=+0.95 volume=+0.45 volatility=+0.50 funding=+1.00
+08:58:01 | WARNING  | Day-start balance is zero, cannot evaluate drawdown
+08:58:01 | DEBUG    | Leverage: 10x (edge=0.495)
+08:58:01 | DEBUG    | Size: 0.1395 BTC | risk=$3.00 | stop_dist=$21.53
+08:58:01 | INFO     | [TEST] ▶ OPEN BUY | entry=$71,795.46 | size=0.1395 BTC | lev=10x | SL=$71,773.90 TP=$71,827.80 | heat=+0.4951 edge=0.4951 | balance=$1001.48
+08:58:01 | DEBUG    | [TEST] Signals at entry: ema_momentum=+0.519 | rsi_reversion=-0.105 | orderbook_imbalance=+0.950 | volume_delta=+0.445 | volatility_regime=+0.500 | funding_rate=+1.000
+08:58:01 | DEBUG    | [Wolf] Trade opened: trade-20260408085801-okx
+08:58:12 | DEBUG    | Heat=0.390 | Edge=0.390 | Dir=LONG | ema_momentum=0.52 rsi_reversion=-0.07 orderbook_imbalance=-0.19 volume_delta=0.26 volatility_regime=0.50 funding_rate=1.00
+08:58:12 | INFO     | [TEST] Price=$71,765.90 | Heat=+0.3899 | Edge=0.3899 | LONG | Balance=$1001.48 | Signals: ema=+0.52 rsi=-0.07 orderbook=-0.19 volume=+0.26 volatility=+0.50 funding=+1.00
+08:58:12 | INFO     | [TEST] ✗ STOP LOSS HIT | price=$71,765.90 crossed SL=$71,773.90
+08:58:12 | INFO     | [TEST] ■ CLOSE LONG (stop_loss) | entry=$71,795.46 → exit=$71,773.90 | PnL=-0.30% (-3.01 USD) | balance=$998.48 | session: 1W/2L (33% WR) total=-0.2%
+08:58:12 | INFO     | [Wolf] Trade logged: trade-20260408085801-okx | BUY BTC/USDT:USDT | exit=stop_loss | -3.01 USD | dur=11s
+08:58:12 | INFO     | Trade #3 PnL: -3.0069 | Session PnL: -1.5225
+08:58:23 | DEBUG    | Heat=0.423 | Edge=0.423 | Dir=LONG | ema_momentum=0.52 rsi_reversion=-0.07 orderbook_imbalance=0.53 volume_delta=0.31 volatility_regime=0.50 funding_rate=1.00
+08:58:23 | INFO     | [TEST] Price=$71,758.90 | Heat=+0.4227 | Edge=0.4227 | LONG | Balance=$998.48 | Signals: ema=+0.52 rsi=-0.07 orderbook=+0.53 volume=+0.31 volatility=+0.50 funding=+1.00
+08:58:23 | WARNING  | Day-start balance is zero, cannot evaluate drawdown
+08:58:23 | DEBUG    | Leverage: 9x (edge=0.423)
+08:58:23 | DEBUG    | Size: 0.1252 BTC | risk=$3.00 | stop_dist=$23.92
+08:58:23 | INFO     | [TEST] ▶ OPEN BUY | entry=$71,773.25 | size=0.1252 BTC | lev=9x | SL=$71,749.30 TP=$71,809.10 | heat=+0.4227 edge=0.4227 | balance=$998.48
+08:58:23 | DEBUG    | [TEST] Signals at entry: ema_momentum=+0.522 | rsi_reversion=-0.070 | orderbook_imbalance=+0.525 | volume_delta=+0.305 | volatility_regime=+0.500 | funding_rate=+1.000
+08:58:23 | DEBUG    | [Wolf] Trade opened: trade-20260408085823-okx
+08:58:34 | DEBUG    | Heat=0.333 | Edge=0.333 | Dir=LONG | ema_momentum=0.52 rsi_reversion=-0.03 orderbook_imbalance=-0.41 volume_delta=0.33 volatility_regime=0.50 funding_rate=1.00
+08:58:34 | INFO     | [TEST] Price=$71,746.40 | Heat=+0.3325 | Edge=0.3325 | LONG | Balance=$998.48 | Signals: ema=+0.52 rsi=-0.03 orderbook=-0.41 volume=+0.33 volatility=+0.50 funding=+1.00
+08:58:34 | INFO     | [TEST] ✗ STOP LOSS HIT | price=$71,746.40 crossed SL=$71,749.30
+08:58:34 | INFO     | [TEST] ■ CLOSE LONG (stop_loss) | entry=$71,773.25 → exit=$71,749.30 | PnL=-0.30% (-3.00 USD) | balance=$995.48 | session: 1W/3L (25% WR) total=-0.5%
+08:58:34 | INFO     | [Wolf] Trade logged: trade-20260408085823-okx | BUY BTC/USDT:USDT | exit=stop_loss | -3.00 USD | dur=11s
+08:58:34 | INFO     | Trade #4 PnL: -2.9989 | Session PnL: -4.5214
+08:58:45 | DEBUG    | Heat=0.274 | Edge=0.274 | Dir=LONG | ema_momentum=0.52 rsi_reversion=-0.04 orderbook_imbalance=-0.49 volume_delta=0.34 volatility_regime=0.50 funding_rate=1.00
+08:58:45 | INFO     | [TEST] Price=$71,747.90 | Heat=+0.2744 | Edge=0.2744 | LONG | Balance=$995.48 | Signals: ema=+0.52 rsi=-0.04 orderbook=-0.49 volume=+0.34 volatility=+0.50 funding=+1.00
+08:58:45 | WARNING  | Day-start balance is zero, cannot evaluate drawdown
+08:58:45 | DEBUG    | Leverage: 7x (edge=0.274)
+08:58:45 | DEBUG    | Size: 0.0971 BTC | risk=$2.99 | stop_dist=$30.75
+08:58:45 | INFO     | [TEST] ▶ OPEN BUY | entry=$71,762.25 | size=0.0971 BTC | lev=7x | SL=$71,731.50 TP=$71,808.40 | heat=+0.2744 edge=0.2744 | balance=$995.48
+08:58:45 | DEBUG    | [TEST] Signals at entry: ema_momentum=+0.519 | rsi_reversion=-0.038 | orderbook_imbalance=-0.486 | volume_delta=+0.338 | volatility_regime=+0.500 | funding_rate=+1.000
+08:58:45 | DEBUG    | [Wolf] Trade opened: trade-20260408085845-okx
+08:58:56 | DEBUG    | Heat=0.251 | Edge=0.251 | Dir=LONG | ema_momentum=0.52 rsi_reversion=-0.06 orderbook_imbalance=-0.40 volume_delta=0.34 volatility_regime=0.50 funding_rate=1.00
+08:58:56 | INFO     | [TEST] Price=$71,759.20 | Heat=+0.2513 | Edge=0.2513 | LONG | Balance=$995.48 | Signals: ema=+0.52 rsi=-0.06 orderbook=-0.40 volume=+0.34 volatility=+0.50 funding=+1.00
+08:58:56 | DEBUG    | [TEST] HOLDING LONG | entry=$71,762.25 current=$71,759.20 | unrealised PnL: -0.03% | SL=$71,731.50 TP=$71,808.40 | edge=0.251
+08:59:08 | DEBUG    | Heat=0.374 | Edge=0.374 | Dir=LONG | ema_momentum=0.53 rsi_reversion=-0.09 orderbook_imbalance=0.80 volume_delta=0.26 volatility_regime=0.50 funding_rate=1.00
+08:59:08 | INFO     | [TEST] Price=$71,781.20 | Heat=+0.3739 | Edge=0.3739 | LONG | Balance=$995.48 | Signals: ema=+0.53 rsi=-0.09 orderbook=+0.80 volume=+0.26 volatility=+0.50 funding=+1.00
+08:59:08 | DEBUG    | [TEST] HOLDING LONG | entry=$71,762.25 current=$71,781.20 | unrealised PnL: +0.18% | SL=$71,731.50 TP=$71,808.40 | edge=0.374
+08:59:19 | DEBUG    | Heat=0.430 | Edge=0.430 | Dir=LONG | ema_momentum=0.53 rsi_reversion=-0.10 orderbook_imbalance=0.70 volume_delta=0.27 volatility_regime=0.50 funding_rate=1.00
+08:59:19 | INFO     | [TEST] Price=$71,790.00 | Heat=+0.4302 | Edge=0.4302 | LONG | Balance=$995.48 | Signals: ema=+0.53 rsi=-0.10 orderbook=+0.70 volume=+0.27 volatility=+0.50 funding=+1.00
+08:59:19 | DEBUG    | [TEST] HOLDING LONG | entry=$71,762.25 current=$71,790.00 | unrealised PnL: +0.27% | SL=$71,731.50 TP=$71,808.40 | edge=0.430
+08:59:30 | DEBUG    | Heat=0.429 | Edge=0.429 | Dir=LONG | ema_momentum=0.52 rsi_reversion=-0.08 orderbook_imbalance=0.39 volume_delta=0.32 volatility_regime=0.50 funding_rate=1.00
+08:59:30 | INFO     | [TEST] Price=$71,770.10 | Heat=+0.4294 | Edge=0.4294 | LONG | Balance=$995.48 | Signals: ema=+0.52 rsi=-0.08 orderbook=+0.39 volume=+0.32 volatility=+0.50 funding=+1.00
+08:59:30 | DEBUG    | [TEST] HOLDING LONG | entry=$71,762.25 current=$71,770.10 | unrealised PnL: +0.08% | SL=$71,731.50 TP=$71,808.40 | edge=0.429
+08:59:41 | DEBUG    | Heat=0.501 | Edge=0.501 | Dir=LONG | ema_momentum=0.52 rsi_reversion=-0.08 orderbook_imbalance=0.99 volume_delta=0.32 volatility_regime=0.50 funding_rate=1.00
+08:59:41 | INFO     | [TEST] Price=$71,770.10 | Heat=+0.5014 | Edge=0.5014 | LONG | Balance=$995.48 | Signals: ema=+0.52 rsi=-0.08 orderbook=+0.99 volume=+0.32 volatility=+0.50 funding=+1.00
+08:59:41 | DEBUG    | [TEST] HOLDING LONG | entry=$71,762.25 current=$71,770.10 | unrealised PnL: +0.08% | SL=$71,731.50 TP=$71,808.40 | edge=0.501
+08:59:52 | DEBUG    | Heat=0.440 | Edge=0.440 | Dir=LONG | ema_momentum=0.52 rsi_reversion=-0.08 orderbook_imbalance=0.15 volume_delta=0.32 volatility_regime=0.50 funding_rate=1.00
+08:59:52 | INFO     | [TEST] Price=$71,771.00 | Heat=+0.4404 | Edge=0.4404 | LONG | Balance=$995.48 | Signals: ema=+0.52 rsi=-0.08 orderbook=+0.15 volume=+0.32 volatility=+0.50 funding=+1.00
+08:59:52 | DEBUG    | [TEST] HOLDING LONG | entry=$71,762.25 current=$71,771.00 | unrealised PnL: +0.09% | SL=$71,731.50 TP=$71,808.40 | edge=0.440
+09:00:03 | DEBUG    | Heat=0.307 | Edge=0.307 | Dir=LONG | ema_momentum=0.53 rsi_reversion=-0.10 orderbook_imbalance=-0.58 volume_delta=0.20 volatility_regime=0.50 funding_rate=1.00
+09:00:03 | INFO     | [TEST] Price=$71,788.40 | Heat=+0.3069 | Edge=0.3069 | LONG | Balance=$995.48 | Signals: ema=+0.53 rsi=-0.10 orderbook=-0.58 volume=+0.20 volatility=+0.50 funding=+1.00
+09:00:03 | DEBUG    | [TEST] HOLDING LONG | entry=$71,762.25 current=$71,788.40 | unrealised PnL: +0.26% | SL=$71,731.50 TP=$71,808.40 | edge=0.307
+09:00:14 | DEBUG    | Heat=0.337 | Edge=0.337 | Dir=LONG | ema_momentum=0.54 rsi_reversion=-0.13 orderbook_imbalance=0.23 volume_delta=0.28 volatility_regime=0.50 funding_rate=1.00
+09:00:14 | INFO     | [TEST] Price=$71,811.80 | Heat=+0.3366 | Edge=0.3366 | LONG | Balance=$995.48 | Signals: ema=+0.54 rsi=-0.13 orderbook=+0.23 volume=+0.28 volatility=+0.50 funding=+1.00
+09:00:14 | INFO     | [TEST] ✓ TAKE PROFIT HIT | price=$71,811.80 crossed TP=$71,808.40
+09:00:14 | INFO     | [TEST] ■ CLOSE LONG (take_profit) | entry=$71,762.25 → exit=$71,808.40 | PnL=+0.45% (+4.48 USD) | balance=$999.96 | session: 2W/3L (40% WR) total=-0.0%
+09:00:14 | INFO     | [Wolf] Trade logged: trade-20260408085845-okx | BUY BTC/USDT:USDT | exit=take_profit | +4.48 USD | dur=89s
+09:00:14 | INFO     | Trade #5 PnL: +4.4814 | Session PnL: -0.0400
+09:00:26 | DEBUG    | Heat=0.219 | Edge=0.219 | Dir=LONG | ema_momentum=0.54 rsi_reversion=-0.15 orderbook_imbalance=-0.89 volume_delta=0.29 volatility_regime=0.50 funding_rate=1.00
+09:00:26 | INFO     | [TEST] Price=$71,814.70 | Heat=+0.2186 | Edge=0.2186 | LONG | Balance=$999.96 | Signals: ema=+0.54 rsi=-0.15 orderbook=-0.89 volume=+0.29 volatility=+0.50 funding=+1.00
+09:00:26 | WARNING  | Day-start balance is zero, cannot evaluate drawdown
+09:00:26 | DEBUG    | Leverage: 7x (edge=0.219)
+09:00:26 | DEBUG    | Size: 0.0975 BTC | risk=$3.00 | stop_dist=$30.78
+09:00:26 | INFO     | [TEST] ▶ OPEN BUY | entry=$71,829.06 | size=0.0975 BTC | lev=7x | SL=$71,798.30 TP=$71,875.20 | heat=+0.2186 edge=0.2186 | balance=$999.96
+09:00:26 | DEBUG    | [TEST] Signals at entry: ema_momentum=+0.537 | rsi_reversion=-0.147 | orderbook_imbalance=-0.890 | volume_delta=+0.285 | volatility_regime=+0.500 | funding_rate=+1.000
+09:00:26 | DEBUG    | [Wolf] Trade opened: trade-20260408090026-okx
+09:00:37 | DEBUG    | Heat=0.266 | Edge=0.266 | Dir=LONG | ema_momentum=0.54 rsi_reversion=-0.14 orderbook_imbalance=-0.06 volume_delta=0.42 volatility_regime=0.50 funding_rate=1.00
+09:00:37 | INFO     | [TEST] Price=$71,820.60 | Heat=+0.2659 | Edge=0.2659 | LONG | Balance=$999.96 | Signals: ema=+0.54 rsi=-0.14 orderbook=-0.06 volume=+0.42 volatility=+0.50 funding=+1.00
+09:00:37 | DEBUG    | [TEST] HOLDING LONG | entry=$71,829.06 current=$71,820.60 | unrealised PnL: -0.08% | SL=$71,798.30 TP=$71,875.20 | edge=0.266
+09:00:48 | DEBUG    | Heat=0.403 | Edge=0.403 | Dir=LONG | ema_momentum=0.54 rsi_reversion=-0.16 orderbook_imbalance=0.87 volume_delta=0.43 volatility_regime=0.50 funding_rate=1.00
+09:00:48 | INFO     | [TEST] Price=$71,820.60 | Heat=+0.4035 | Edge=0.4035 | LONG | Balance=$999.96 | Signals: ema=+0.54 rsi=-0.16 orderbook=+0.87 volume=+0.43 volatility=+0.50 funding=+1.00
+09:00:48 | DEBUG    | [TEST] HOLDING LONG | entry=$71,829.06 current=$71,820.60 | unrealised PnL: -0.08% | SL=$71,798.30 TP=$71,875.20 | edge=0.403
+09:00:59 | DEBUG    | Heat=0.372 | Edge=0.372 | Dir=LONG | ema_momentum=0.54 rsi_reversion=-0.14 orderbook_imbalance=-0.05 volume_delta=0.46 volatility_regime=0.50 funding_rate=1.00
+09:00:59 | INFO     | [TEST] Price=$71,819.10 | Heat=+0.3721 | Edge=0.3721 | LONG | Balance=$999.96 | Signals: ema=+0.54 rsi=-0.14 orderbook=-0.05 volume=+0.46 volatility=+0.50 funding=+1.00
+09:00:59 | DEBUG    | [TEST] HOLDING LONG | entry=$71,829.06 current=$71,819.10 | unrealised PnL: -0.10% | SL=$71,798.30 TP=$71,875.20 | edge=0.372
+09:01:11 | DEBUG    | Heat=0.284 | Edge=0.284 | Dir=LONG | ema_momentum=0.54 rsi_reversion=-0.11 orderbook_imbalance=-0.60 volume_delta=0.38 volatility_regime=0.50 funding_rate=1.00
+09:01:11 | INFO     | [TEST] Price=$71,808.40 | Heat=+0.2842 | Edge=0.2842 | LONG | Balance=$999.96 | Signals: ema=+0.54 rsi=-0.11 orderbook=-0.60 volume=+0.38 volatility=+0.50 funding=+1.00
+09:01:11 | DEBUG    | [TEST] HOLDING LONG | entry=$71,829.06 current=$71,808.40 | unrealised PnL: -0.20% | SL=$71,798.30 TP=$71,875.20 | edge=0.284
+09:01:22 | DEBUG    | Heat=0.236 | Edge=0.236 | Dir=LONG | ema_momentum=0.54 rsi_reversion=-0.11 orderbook_imbalance=-0.60 volume_delta=0.38 volatility_regime=0.50 funding_rate=1.00
+09:01:22 | INFO     | [TEST] Price=$71,808.40 | Heat=+0.2359 | Edge=0.2359 | LONG | Balance=$999.96 | Signals: ema=+0.54 rsi=-0.11 orderbook=-0.60 volume=+0.38 volatility=+0.50 funding=+1.00
+09:01:22 | DEBUG    | [TEST] HOLDING LONG | entry=$71,829.06 current=$71,808.40 | unrealised PnL: -0.20% | SL=$71,798.30 TP=$71,875.20 | edge=0.236
+09:01:33 | DEBUG    | Heat=0.392 | Edge=0.392 | Dir=LONG | ema_momentum=0.54 rsi_reversion=-0.13 orderbook_imbalance=0.87 volume_delta=0.46 volatility_regime=0.50 funding_rate=1.00
+09:01:33 | INFO     | [TEST] Price=$71,819.80 | Heat=+0.3916 | Edge=0.3916 | LONG | Balance=$999.96 | Signals: ema=+0.54 rsi=-0.13 orderbook=+0.87 volume=+0.46 volatility=+0.50 funding=+1.00
+09:01:33 | DEBUG    | [TEST] HOLDING LONG | entry=$71,829.06 current=$71,819.80 | unrealised PnL: -0.09% | SL=$71,798.30 TP=$71,875.20 | edge=0.392
+09:01:44 | DEBUG    | Heat=0.387 | Edge=0.387 | Dir=LONG | ema_momentum=0.55 rsi_reversion=-0.16 orderbook_imbalance=0.01 volume_delta=0.62 volatility_regime=0.50 funding_rate=1.00
+09:01:44 | INFO     | [TEST] Price=$71,833.00 | Heat=+0.3866 | Edge=0.3866 | LONG | Balance=$999.96 | Signals: ema=+0.55 rsi=-0.16 orderbook=+0.01 volume=+0.62 volatility=+0.50 funding=+1.00
+09:01:44 | DEBUG    | [TEST] HOLDING LONG | entry=$71,829.06 current=$71,833.00 | unrealised PnL: +0.04% | SL=$71,798.30 TP=$71,875.20 | edge=0.387
+09:01:55 | DEBUG    | Heat=0.384 | Edge=0.384 | Dir=LONG | ema_momentum=0.55 rsi_reversion=-0.17 orderbook_imbalance=-0.07 volume_delta=0.72 volatility_regime=0.50 funding_rate=1.00
+09:01:55 | INFO     | [TEST] Price=$71,841.10 | Heat=+0.3841 | Edge=0.3841 | LONG | Balance=$999.96 | Signals: ema=+0.55 rsi=-0.17 orderbook=-0.07 volume=+0.72 volatility=+0.50 funding=+1.00
+09:01:55 | DEBUG    | [TEST] HOLDING LONG | entry=$71,829.06 current=$71,841.10 | unrealised PnL: +0.12% | SL=$71,798.30 TP=$71,875.20 | edge=0.384
+09:02:06 | DEBUG    | Heat=0.418 | Edge=0.418 | Dir=LONG | ema_momentum=0.55 rsi_reversion=-0.17 orderbook_imbalance=0.51 volume_delta=0.34 volatility_regime=0.50 funding_rate=1.00
+09:02:06 | INFO     | [TEST] Price=$71,845.90 | Heat=+0.4179 | Edge=0.4179 | LONG | Balance=$999.96 | Signals: ema=+0.55 rsi=-0.17 orderbook=+0.51 volume=+0.34 volatility=+0.50 funding=+1.00
+09:02:06 | DEBUG    | [TEST] HOLDING LONG | entry=$71,829.06 current=$71,845.90 | unrealised PnL: +0.16% | SL=$71,798.30 TP=$71,875.20 | edge=0.418
+09:02:18 | DEBUG    | Heat=0.379 | Edge=0.379 | Dir=LONG | ema_momentum=0.55 rsi_reversion=-0.17 orderbook_imbalance=-0.03 volume_delta=0.42 volatility_regime=0.50 funding_rate=1.00
+09:02:18 | INFO     | [TEST] Price=$71,841.00 | Heat=+0.3786 | Edge=0.3786 | LONG | Balance=$999.96 | Signals: ema=+0.55 rsi=-0.17 orderbook=-0.03 volume=+0.42 volatility=+0.50 funding=+1.00
+09:02:18 | DEBUG    | [TEST] HOLDING LONG | entry=$71,829.06 current=$71,841.00 | unrealised PnL: +0.12% | SL=$71,798.30 TP=$71,875.20 | edge=0.379
+09:02:29 | DEBUG    | Heat=0.302 | Edge=0.302 | Dir=LONG | ema_momentum=0.55 rsi_reversion=-0.17 orderbook_imbalance=-0.58 volume_delta=0.54 volatility_regime=0.50 funding_rate=1.00
+09:02:29 | INFO     | [TEST] Price=$71,844.40 | Heat=+0.3024 | Edge=0.3024 | LONG | Balance=$999.96 | Signals: ema=+0.55 rsi=-0.17 orderbook=-0.58 volume=+0.54 volatility=+0.50 funding=+1.00
+09:02:29 | DEBUG    | [TEST] HOLDING LONG | entry=$71,829.06 current=$71,844.40 | unrealised PnL: +0.15% | SL=$71,798.30 TP=$71,875.20 | edge=0.302
+09:02:40 | DEBUG    | Heat=0.301 | Edge=0.301 | Dir=LONG | ema_momentum=0.55 rsi_reversion=-0.17 orderbook_imbalance=-0.18 volume_delta=0.46 volatility_regime=0.50 funding_rate=1.00
+09:02:40 | INFO     | [TEST] Price=$71,845.30 | Heat=+0.3010 | Edge=0.3010 | LONG | Balance=$999.96 | Signals: ema=+0.55 rsi=-0.17 orderbook=-0.18 volume=+0.46 volatility=+0.50 funding=+1.00
+09:02:40 | DEBUG    | [TEST] HOLDING LONG | entry=$71,829.06 current=$71,845.30 | unrealised PnL: +0.16% | SL=$71,798.30 TP=$71,875.20 | edge=0.301
+09:02:51 | DEBUG    | Heat=0.314 | Edge=0.314 | Dir=LONG | ema_momentum=0.55 rsi_reversion=-0.17 orderbook_imbalance=-0.07 volume_delta=0.46 volatility_regime=0.50 funding_rate=1.00
+09:02:51 | INFO     | [TEST] Price=$71,845.30 | Heat=+0.3136 | Edge=0.3136 | LONG | Balance=$999.96 | Signals: ema=+0.55 rsi=-0.17 orderbook=-0.07 volume=+0.46 volatility=+0.50 funding=+1.00
+09:02:51 | DEBUG    | [TEST] HOLDING LONG | entry=$71,829.06 current=$71,845.30 | unrealised PnL: +0.16% | SL=$71,798.30 TP=$71,875.20 | edge=0.314
+09:03:02 | DEBUG    | Heat=0.470 | Edge=0.470 | Dir=LONG | ema_momentum=0.55 rsi_reversion=-0.18 orderbook_imbalance=0.99 volume_delta=0.72 volatility_regime=0.50 funding_rate=1.00
+09:03:02 | INFO     | [TEST] Price=$71,849.80 | Heat=+0.4705 | Edge=0.4705 | LONG | Balance=$999.96 | Signals: ema=+0.55 rsi=-0.18 orderbook=+0.99 volume=+0.72 volatility=+0.50 funding=+1.00
+09:03:02 | DEBUG    | [TEST] HOLDING LONG | entry=$71,829.06 current=$71,849.80 | unrealised PnL: +0.20% | SL=$71,798.30 TP=$71,875.20 | edge=0.470
+09:03:13 | DEBUG    | Heat=0.378 | Edge=0.378 | Dir=LONG | ema_momentum=0.56 rsi_reversion=-0.18 orderbook_imbalance=-0.29 volume_delta=0.44 volatility_regime=0.50 funding_rate=1.00
+09:03:13 | INFO     | [TEST] Price=$71,852.60 | Heat=+0.3784 | Edge=0.3784 | LONG | Balance=$999.96 | Signals: ema=+0.56 rsi=-0.18 orderbook=-0.29 volume=+0.44 volatility=+0.50 funding=+1.00
+09:03:13 | DEBUG    | [TEST] HOLDING LONG | entry=$71,829.06 current=$71,852.60 | unrealised PnL: +0.23% | SL=$71,798.30 TP=$71,875.20 | edge=0.378
+09:03:25 | DEBUG    | Heat=0.363 | Edge=0.363 | Dir=LONG | ema_momentum=0.56 rsi_reversion=-0.18 orderbook_imbalance=-0.12 volume_delta=0.62 volatility_regime=0.50 funding_rate=1.00
+09:03:25 | INFO     | [TEST] Price=$71,858.00 | Heat=+0.3634 | Edge=0.3634 | LONG | Balance=$999.96 | Signals: ema=+0.56 rsi=-0.18 orderbook=-0.12 volume=+0.62 volatility=+0.50 funding=+1.00
+09:03:25 | DEBUG    | [TEST] HOLDING LONG | entry=$71,829.06 current=$71,858.00 | unrealised PnL: +0.28% | SL=$71,798.30 TP=$71,875.20 | edge=0.363
+09:03:36 | DEBUG    | Heat=0.471 | Edge=0.471 | Dir=LONG | ema_momentum=0.56 rsi_reversion=-0.18 orderbook_imbalance=0.84 volume_delta=0.62 volatility_regime=0.50 funding_rate=1.00
+09:03:36 | INFO     | [TEST] Price=$71,857.90 | Heat=+0.4706 | Edge=0.4706 | LONG | Balance=$999.96 | Signals: ema=+0.56 rsi=-0.18 orderbook=+0.84 volume=+0.62 volatility=+0.50 funding=+1.00
+09:03:36 | DEBUG    | [TEST] HOLDING LONG | entry=$71,829.06 current=$71,857.90 | unrealised PnL: +0.28% | SL=$71,798.30 TP=$71,875.20 | edge=0.471
+09:03:47 | DEBUG    | Heat=0.430 | Edge=0.430 | Dir=LONG | ema_momentum=0.56 rsi_reversion=-0.18 orderbook_imbalance=-0.05 volume_delta=0.70 volatility_regime=0.50 funding_rate=1.00
+09:03:47 | INFO     | [TEST] Price=$71,852.50 | Heat=+0.4303 | Edge=0.4303 | LONG | Balance=$999.96 | Signals: ema=+0.56 rsi=-0.18 orderbook=-0.05 volume=+0.70 volatility=+0.50 funding=+1.00
+09:03:47 | DEBUG    | [TEST] HOLDING LONG | entry=$71,829.06 current=$71,852.50 | unrealised PnL: +0.23% | SL=$71,798.30 TP=$71,875.20 | edge=0.430
+09:03:58 | DEBUG    | Heat=0.396 | Edge=0.396 | Dir=LONG | ema_momentum=0.56 rsi_reversion=-0.15 orderbook_imbalance=-0.13 volume_delta=0.66 volatility_regime=0.50 funding_rate=1.00
+09:03:58 | INFO     | [TEST] Price=$71,839.90 | Heat=+0.3964 | Edge=0.3964 | LONG | Balance=$999.96 | Signals: ema=+0.56 rsi=-0.15 orderbook=-0.13 volume=+0.66 volatility=+0.50 funding=+1.00
+09:03:58 | DEBUG    | [TEST] HOLDING LONG | entry=$71,829.06 current=$71,839.90 | unrealised PnL: +0.11% | SL=$71,798.30 TP=$71,875.20 | edge=0.396
+09:04:09 | DEBUG    | Heat=0.356 | Edge=0.356 | Dir=LONG | ema_momentum=0.55 rsi_reversion=-0.43 orderbook_imbalance=0.04 volume_delta=0.38 volatility_regime=0.50 funding_rate=1.00
+09:04:09 | INFO     | [TEST] Price=$71,837.10 | Heat=+0.3563 | Edge=0.3563 | LONG | Balance=$999.96 | Signals: ema=+0.55 rsi=-0.43 orderbook=+0.04 volume=+0.38 volatility=+0.50 funding=+1.00
+09:04:09 | DEBUG    | [TEST] HOLDING LONG | entry=$71,829.06 current=$71,837.10 | unrealised PnL: +0.08% | SL=$71,798.30 TP=$71,875.20 | edge=0.356
+09:04:20 | DEBUG    | Heat=0.463 | Edge=0.463 | Dir=LONG | ema_momentum=0.55 rsi_reversion=-0.12 orderbook_imbalance=0.97 volume_delta=0.37 volatility_regime=0.50 funding_rate=1.00
+09:04:20 | INFO     | [TEST] Price=$71,824.70 | Heat=+0.4633 | Edge=0.4633 | LONG | Balance=$999.96 | Signals: ema=+0.55 rsi=-0.12 orderbook=+0.97 volume=+0.37 volatility=+0.50 funding=+1.00
+09:04:20 | DEBUG    | [TEST] HOLDING LONG | entry=$71,829.06 current=$71,824.70 | unrealised PnL: -0.04% | SL=$71,798.30 TP=$71,875.20 | edge=0.463
+09:04:31 | DEBUG    | Heat=0.527 | Edge=0.527 | Dir=LONG | ema_momentum=0.55 rsi_reversion=-0.08 orderbook_imbalance=1.00 volume_delta=0.37 volatility_regime=0.50 funding_rate=1.00
+09:04:31 | INFO     | [TEST] Price=$71,804.90 | Heat=+0.5274 | Edge=0.5274 | LONG | Balance=$999.96 | Signals: ema=+0.55 rsi=-0.08 orderbook=+1.00 volume=+0.37 volatility=+0.50 funding=+1.00
+09:04:31 | DEBUG    | [TEST] HOLDING LONG | entry=$71,829.06 current=$71,804.90 | unrealised PnL: -0.24% | SL=$71,798.30 TP=$71,875.20 | edge=0.527
+09:04:43 | DEBUG    | Heat=0.475 | Edge=0.475 | Dir=LONG | ema_momentum=0.55 rsi_reversion=-0.11 orderbook_imbalance=0.24 volume_delta=0.42 volatility_regime=0.50 funding_rate=1.00
+09:04:43 | INFO     | [TEST] Price=$71,821.40 | Heat=+0.4752 | Edge=0.4752 | LONG | Balance=$999.96 | Signals: ema=+0.55 rsi=-0.11 orderbook=+0.24 volume=+0.42 volatility=+0.50 funding=+1.00
+09:04:43 | DEBUG    | [TEST] HOLDING LONG | entry=$71,829.06 current=$71,821.40 | unrealised PnL: -0.07% | SL=$71,798.30 TP=$71,875.20 | edge=0.475
+09:04:54 | DEBUG    | Heat=0.304 | Edge=0.304 | Dir=LONG | ema_momentum=0.55 rsi_reversion=-0.12 orderbook_imbalance=-0.95 volume_delta=0.44 volatility_regime=0.50 funding_rate=1.00
+09:04:54 | INFO     | [TEST] Price=$71,827.00 | Heat=+0.3042 | Edge=0.3042 | LONG | Balance=$999.96 | Signals: ema=+0.55 rsi=-0.12 orderbook=-0.95 volume=+0.44 volatility=+0.50 funding=+1.00
+09:04:54 | DEBUG    | [TEST] HOLDING LONG | entry=$71,829.06 current=$71,827.00 | unrealised PnL: -0.02% | SL=$71,798.30 TP=$71,875.20 | edge=0.304
+09:05:05 | DEBUG    | Heat=0.430 | Edge=0.430 | Dir=LONG | ema_momentum=0.56 rsi_reversion=-0.17 orderbook_imbalance=0.97 volume_delta=0.34 volatility_regime=0.50 funding_rate=1.00
+09:05:05 | INFO     | [TEST] Price=$71,860.40 | Heat=+0.4299 | Edge=0.4299 | LONG | Balance=$999.96 | Signals: ema=+0.56 rsi=-0.17 orderbook=+0.97 volume=+0.34 volatility=+0.50 funding=+1.00
+09:05:05 | DEBUG    | [TEST] HOLDING LONG | entry=$71,829.06 current=$71,860.40 | unrealised PnL: +0.31% | SL=$71,798.30 TP=$71,875.20 | edge=0.430
+09:05:16 | DEBUG    | Heat=0.359 | Edge=0.359 | Dir=LONG | ema_momentum=0.56 rsi_reversion=-0.18 orderbook_imbalance=-0.35 volume_delta=0.55 volatility_regime=0.50 funding_rate=1.00
+09:05:16 | INFO     | [TEST] Price=$71,870.20 | Heat=+0.3585 | Edge=0.3585 | LONG | Balance=$999.96 | Signals: ema=+0.56 rsi=-0.18 orderbook=-0.35 volume=+0.55 volatility=+0.50 funding=+1.00
+09:05:16 | DEBUG    | [TEST] HOLDING LONG | entry=$71,829.06 current=$71,870.20 | unrealised PnL: +0.40% | SL=$71,798.30 TP=$71,875.20 | edge=0.359
+09:05:27 | DEBUG    | Heat=0.321 | Edge=0.321 | Dir=LONG | ema_momentum=0.56 rsi_reversion=-0.18 orderbook_imbalance=-0.33 volume_delta=0.55 volatility_regime=0.50 funding_rate=0.99
+09:05:27 | INFO     | [TEST] Price=$71,865.10 | Heat=+0.3213 | Edge=0.3213 | LONG | Balance=$999.96 | Signals: ema=+0.56 rsi=-0.18 orderbook=-0.33 volume=+0.55 volatility=+0.50 funding=+0.99
+09:05:27 | DEBUG    | [TEST] HOLDING LONG | entry=$71,829.06 current=$71,865.10 | unrealised PnL: +0.35% | SL=$71,798.30 TP=$71,875.20 | edge=0.321
+09:05:38 | DEBUG    | Heat=0.289 | Edge=0.289 | Dir=LONG | ema_momentum=0.56 rsi_reversion=-0.45 orderbook_imbalance=-0.26 volume_delta=0.50 volatility_regime=0.50 funding_rate=0.99
+09:05:38 | INFO     | [TEST] Price=$71,849.30 | Heat=+0.2888 | Edge=0.2888 | LONG | Balance=$999.96 | Signals: ema=+0.56 rsi=-0.45 orderbook=-0.26 volume=+0.50 volatility=+0.50 funding=+0.99
+09:05:38 | DEBUG    | [TEST] HOLDING LONG | entry=$71,829.06 current=$71,849.30 | unrealised PnL: +0.20% | SL=$71,798.30 TP=$71,875.20 | edge=0.289
+09:05:50 | DEBUG    | Heat=0.277 | Edge=0.277 | Dir=LONG | ema_momentum=0.56 rsi_reversion=-0.15 orderbook_imbalance=-0.36 volume_delta=0.50 volatility_regime=0.50 funding_rate=0.99
+09:05:50 | INFO     | [TEST] Price=$71,855.90 | Heat=+0.2765 | Edge=0.2765 | LONG | Balance=$999.96 | Signals: ema=+0.56 rsi=-0.15 orderbook=-0.36 volume=+0.50 volatility=+0.50 funding=+0.99
+09:05:50 | DEBUG    | [TEST] HOLDING LONG | entry=$71,829.06 current=$71,855.90 | unrealised PnL: +0.26% | SL=$71,798.30 TP=$71,875.20 | edge=0.277
+09:06:01 | DEBUG    | Heat=0.325 | Edge=0.325 | Dir=LONG | ema_momentum=0.56 rsi_reversion=-0.18 orderbook_imbalance=-0.07 volume_delta=0.74 volatility_regime=0.50 funding_rate=0.99
+09:06:01 | INFO     | [TEST] Price=$71,866.20 | Heat=+0.3248 | Edge=0.3248 | LONG | Balance=$999.96 | Signals: ema=+0.56 rsi=-0.18 orderbook=-0.07 volume=+0.74 volatility=+0.50 funding=+0.99
+09:06:01 | DEBUG    | [TEST] HOLDING LONG | entry=$71,829.06 current=$71,866.20 | unrealised PnL: +0.36% | SL=$71,798.30 TP=$71,875.20 | edge=0.325
+09:06:12 | DEBUG    | Heat=0.465 | Edge=0.465 | Dir=LONG | ema_momentum=0.57 rsi_reversion=-0.20 orderbook_imbalance=0.99 volume_delta=0.59 volatility_regime=0.50 funding_rate=0.99
+09:06:12 | INFO     | [TEST] Price=$71,880.10 | Heat=+0.4646 | Edge=0.4646 | LONG | Balance=$999.96 | Signals: ema=+0.57 rsi=-0.20 orderbook=+0.99 volume=+0.59 volatility=+0.50 funding=+0.99
+09:06:12 | INFO     | [TEST] ✓ TAKE PROFIT HIT | price=$71,880.10 crossed TP=$71,875.20
+09:06:12 | INFO     | [TEST] ■ CLOSE LONG (take_profit) | entry=$71,829.06 → exit=$71,875.20 | PnL=+0.45% (+4.50 USD) | balance=$1004.46 | session: 3W/3L (50% WR) total=+0.4%
+09:06:12 | INFO     | [Wolf] Trade logged: trade-20260408090026-okx | BUY BTC/USDT:USDT | exit=take_profit | +4.50 USD | dur=346s
+09:06:12 | INFO     | Trade #6 PnL: +4.4960 | Session PnL: +4.4560
+09:06:23 | DEBUG    | Heat=0.482 | Edge=0.482 | Dir=LONG | ema_momentum=0.58 rsi_reversion=-0.57 orderbook_imbalance=0.48 volume_delta=0.87 volatility_regime=0.50 funding_rate=0.97
+09:06:23 | INFO     | [TEST] Price=$71,891.90 | Heat=+0.4822 | Edge=0.4822 | LONG | Balance=$1004.46 | Signals: ema=+0.58 rsi=-0.57 orderbook=+0.48 volume=+0.87 volatility=+0.50 funding=+0.97
+09:06:23 | WARNING  | Day-start balance is zero, cannot evaluate drawdown
+09:06:23 | DEBUG    | Leverage: 10x (edge=0.482)
+09:06:23 | DEBUG    | Size: 0.1397 BTC | risk=$3.01 | stop_dist=$21.57
+09:06:23 | INFO     | [TEST] ▶ OPEN BUY | entry=$71,906.28 | size=0.1397 BTC | lev=10x | SL=$71,884.70 TP=$71,938.60 | heat=+0.4822 edge=0.4822 | balance=$1004.46
+09:06:23 | DEBUG    | [TEST] Signals at entry: ema_momentum=+0.575 | rsi_reversion=-0.570 | orderbook_imbalance=+0.479 | volume_delta=+0.872 | volatility_regime=+0.500 | funding_rate=+0.969
+09:06:23 | DEBUG    | [Wolf] Trade opened: trade-20260408090623-okx
+09:06:34 | DEBUG    | Heat=0.480 | Edge=0.480 | Dir=LONG | ema_momentum=0.57 rsi_reversion=-0.53 orderbook_imbalance=0.32 volume_delta=1.00 volatility_regime=0.30 funding_rate=0.97
+09:06:34 | INFO     | [TEST] Price=$71,913.80 | Heat=+0.4800 | Edge=0.4800 | LONG | Balance=$1004.46 | Signals: ema=+0.57 rsi=-0.53 orderbook=+0.32 volume=+1.00 volatility=+0.30 funding=+0.97
+09:06:34 | DEBUG    | [TEST] HOLDING LONG | entry=$71,906.28 current=$71,913.80 | unrealised PnL: +0.10% | SL=$71,884.70 TP=$71,938.60 | edge=0.480
+09:06:46 | DEBUG    | Heat=0.461 | Edge=0.461 | Dir=LONG | ema_momentum=0.57 rsi_reversion=-0.52 orderbook_imbalance=0.17 volume_delta=1.00 volatility_regime=0.30 funding_rate=0.97
+09:06:46 | INFO     | [TEST] Price=$71,910.90 | Heat=+0.4614 | Edge=0.4614 | LONG | Balance=$1004.46 | Signals: ema=+0.57 rsi=-0.52 orderbook=+0.17 volume=+1.00 volatility=+0.30 funding=+0.97
+09:06:46 | DEBUG    | [TEST] HOLDING LONG | entry=$71,906.28 current=$71,910.90 | unrealised PnL: +0.06% | SL=$71,884.70 TP=$71,938.60 | edge=0.461
+09:06:57 | DEBUG    | Heat=0.515 | Edge=0.515 | Dir=LONG | ema_momentum=0.58 rsi_reversion=-0.60 orderbook_imbalance=0.73 volume_delta=1.00 volatility_regime=0.30 funding_rate=0.97
+09:06:57 | INFO     | [TEST] Price=$71,952.00 | Heat=+0.5151 | Edge=0.5151 | LONG | Balance=$1004.46 | Signals: ema=+0.58 rsi=-0.60 orderbook=+0.73 volume=+1.00 volatility=+0.30 funding=+0.97
+09:06:57 | INFO     | [TEST] ✓ TAKE PROFIT HIT | price=$71,952.00 crossed TP=$71,938.60
+09:06:57 | INFO     | [TEST] ■ CLOSE LONG (take_profit) | entry=$71,906.28 → exit=$71,938.60 | PnL=+0.45% (+4.51 USD) | balance=$1008.97 | session: 4W/3L (57% WR) total=+0.9%
+09:06:57 | INFO     | [Wolf] Trade logged: trade-20260408090623-okx | BUY BTC/USDT:USDT | exit=take_profit | +4.51 USD | dur=33s
+09:06:57 | INFO     | Trade #7 PnL: +4.5150 | Session PnL: +8.9710
+09:07:08 | DEBUG    | Heat=0.530 | Edge=0.530 | Dir=LONG | ema_momentum=0.58 rsi_reversion=-0.20 orderbook_imbalance=0.84 volume_delta=0.36 volatility_regime=0.50 funding_rate=0.97
+09:07:08 | INFO     | [TEST] Price=$71,914.60 | Heat=+0.5296 | Edge=0.5296 | LONG | Balance=$1008.97 | Signals: ema=+0.58 rsi=-0.20 orderbook=+0.84 volume=+0.36 volatility=+0.50 funding=+0.97
+09:07:08 | WARNING  | Day-start balance is zero, cannot evaluate drawdown
+09:07:08 | DEBUG    | Leverage: 11x (edge=0.530)
+09:07:08 | DEBUG    | Size: 0.1543 BTC | risk=$3.03 | stop_dist=$19.61
+09:07:08 | INFO     | [TEST] ▶ OPEN BUY | entry=$71,928.98 | size=0.1543 BTC | lev=11x | SL=$71,909.40 TP=$71,958.40 | heat=+0.5296 edge=0.5296 | balance=$1008.97
+09:07:08 | DEBUG    | [TEST] Signals at entry: ema_momentum=+0.581 | rsi_reversion=-0.199 | orderbook_imbalance=+0.837 | volume_delta=+0.360 | volatility_regime=+0.500 | funding_rate=+0.969
+09:07:08 | DEBUG    | [Wolf] Trade opened: trade-20260408090708-okx
+09:07:19 | DEBUG    | Heat=0.556 | Edge=0.556 | Dir=LONG | ema_momentum=0.58 rsi_reversion=-0.17 orderbook_imbalance=0.99 volume_delta=0.37 volatility_regime=0.50 funding_rate=0.95
+09:07:19 | INFO     | [TEST] Price=$71,901.00 | Heat=+0.5564 | Edge=0.5564 | LONG | Balance=$1008.97 | Signals: ema=+0.58 rsi=-0.17 orderbook=+0.99 volume=+0.37 volatility=+0.50 funding=+0.95
+09:07:19 | INFO     | [TEST] ✗ STOP LOSS HIT | price=$71,901.00 crossed SL=$71,909.40
+09:07:19 | INFO     | [TEST] ■ CLOSE LONG (stop_loss) | entry=$71,928.98 → exit=$71,909.40 | PnL=-0.30% (-3.02 USD) | balance=$1005.95 | session: 4W/4L (50% WR) total=+0.6%
+09:07:19 | INFO     | [Wolf] Trade logged: trade-20260408090708-okx | BUY BTC/USDT:USDT | exit=stop_loss | -3.02 USD | dur=11s
+09:07:19 | INFO     | Trade #8 PnL: -3.0217 | Session PnL: +5.9493
+09:07:30 | DEBUG    | Heat=0.424 | Edge=0.424 | Dir=LONG | ema_momentum=0.58 rsi_reversion=-0.17 orderbook_imbalance=-0.24 volume_delta=0.37 volatility_regime=0.50 funding_rate=0.95
+09:07:30 | INFO     | [TEST] Price=$71,900.70 | Heat=+0.4242 | Edge=0.4242 | LONG | Balance=$1005.95 | Signals: ema=+0.58 rsi=-0.17 orderbook=-0.24 volume=+0.37 volatility=+0.50 funding=+0.95
+09:07:30 | WARNING  | Day-start balance is zero, cannot evaluate drawdown
+09:07:30 | DEBUG    | Leverage: 9x (edge=0.424)
+09:07:30 | DEBUG    | Size: 0.1259 BTC | risk=$3.02 | stop_dist=$23.97
+09:07:30 | INFO     | [TEST] ▶ OPEN BUY | entry=$71,915.08 | size=0.1259 BTC | lev=9x | SL=$71,891.10 TP=$71,951.00 | heat=+0.4242 edge=0.4242 | balance=$1005.95
+09:07:30 | DEBUG    | [TEST] Signals at entry: ema_momentum=+0.578 | rsi_reversion=-0.170 | orderbook_imbalance=-0.237 | volume_delta=+0.365 | volatility_regime=+0.500 | funding_rate=+0.948
+09:07:30 | DEBUG    | [Wolf] Trade opened: trade-20260408090730-okx
+09:07:41 | DEBUG    | Heat=0.367 | Edge=0.367 | Dir=LONG | ema_momentum=0.58 rsi_reversion=-0.50 orderbook_imbalance=0.06 volume_delta=0.37 volatility_regime=0.50 funding_rate=0.95
+09:07:41 | INFO     | [TEST] Price=$71,915.60 | Heat=+0.3672 | Edge=0.3672 | LONG | Balance=$1005.95 | Signals: ema=+0.58 rsi=-0.50 orderbook=+0.06 volume=+0.37 volatility=+0.50 funding=+0.95
+09:07:41 | DEBUG    | [TEST] HOLDING LONG | entry=$71,915.08 current=$71,915.60 | unrealised PnL: +0.01% | SL=$71,891.10 TP=$71,951.00 | edge=0.367
+09:07:52 | DEBUG    | Heat=0.353 | Edge=0.353 | Dir=LONG | ema_momentum=0.58 rsi_reversion=-0.18 orderbook_imbalance=0.04 volume_delta=0.37 volatility_regime=0.50 funding_rate=0.95
+09:07:52 | INFO     | [TEST] Price=$71,905.20 | Heat=+0.3529 | Edge=0.3529 | LONG | Balance=$1005.95 | Signals: ema=+0.58 rsi=-0.18 orderbook=+0.04 volume=+0.37 volatility=+0.50 funding=+0.95
+09:07:52 | DEBUG    | [TEST] HOLDING LONG | entry=$71,915.08 current=$71,905.20 | unrealised PnL: -0.12% | SL=$71,891.10 TP=$71,951.00 | edge=0.353
+09:08:03 | DEBUG    | Heat=0.463 | Edge=0.463 | Dir=LONG | ema_momentum=0.58 rsi_reversion=-0.17 orderbook_imbalance=0.99 volume_delta=0.40 volatility_regime=0.50 funding_rate=0.95
+09:08:03 | INFO     | [TEST] Price=$71,900.00 | Heat=+0.4629 | Edge=0.4629 | LONG | Balance=$1005.95 | Signals: ema=+0.58 rsi=-0.17 orderbook=+0.99 volume=+0.40 volatility=+0.50 funding=+0.95
+09:08:03 | DEBUG    | [TEST] HOLDING LONG | entry=$71,915.08 current=$71,900.00 | unrealised PnL: -0.19% | SL=$71,891.10 TP=$71,951.00 | edge=0.463
+09:08:14 | DEBUG    | Heat=0.405 | Edge=0.405 | Dir=LONG | ema_momentum=0.59 rsi_reversion=-0.52 orderbook_imbalance=0.17 volume_delta=0.41 volatility_regime=0.50 funding_rate=0.95
+09:08:14 | INFO     | [TEST] Price=$71,901.60 | Heat=+0.4053 | Edge=0.4053 | LONG | Balance=$1005.95 | Signals: ema=+0.59 rsi=-0.52 orderbook=+0.17 volume=+0.41 volatility=+0.50 funding=+0.95
+09:08:14 | DEBUG    | [TEST] HOLDING LONG | entry=$71,915.08 current=$71,901.60 | unrealised PnL: -0.17% | SL=$71,891.10 TP=$71,951.00 | edge=0.405
+09:08:26 | DEBUG    | Heat=0.447 | Edge=0.447 | Dir=LONG | ema_momentum=0.58 rsi_reversion=-0.44 orderbook_imbalance=0.75 volume_delta=0.41 volatility_regime=0.50 funding_rate=0.95
+09:08:26 | INFO     | [TEST] Price=$71,888.00 | Heat=+0.4465 | Edge=0.4465 | LONG | Balance=$1005.95 | Signals: ema=+0.58 rsi=-0.44 orderbook=+0.75 volume=+0.41 volatility=+0.50 funding=+0.95
+09:08:26 | INFO     | [TEST] ✗ STOP LOSS HIT | price=$71,888.00 crossed SL=$71,891.10
+09:08:26 | INFO     | [TEST] ■ CLOSE LONG (stop_loss) | entry=$71,915.08 → exit=$71,891.10 | PnL=-0.30% (-3.02 USD) | balance=$1002.93 | session: 4W/5L (44% WR) total=+0.3%
+09:08:26 | INFO     | [Wolf] Trade logged: trade-20260408090730-okx | BUY BTC/USDT:USDT | exit=stop_loss | -3.02 USD | dur=55s
+09:08:26 | INFO     | Trade #9 PnL: -3.0189 | Session PnL: +2.9304
+09:08:37 | DEBUG    | Heat=0.258 | Edge=0.258 | Dir=LONG | ema_momentum=0.58 rsi_reversion=-0.46 orderbook_imbalance=-0.99 volume_delta=0.41 volatility_regime=0.50 funding_rate=0.93
+09:08:37 | INFO     | [TEST] Price=$71,897.20 | Heat=+0.2584 | Edge=0.2584 | LONG | Balance=$1002.93 | Signals: ema=+0.58 rsi=-0.46 orderbook=-0.99 volume=+0.41 volatility=+0.50 funding=+0.93
+09:08:37 | WARNING  | Day-start balance is zero, cannot evaluate drawdown
+09:08:37 | DEBUG    | Leverage: 7x (edge=0.258)
+09:08:37 | DEBUG    | Size: 0.0976 BTC | risk=$3.01 | stop_dist=$30.81
+09:08:37 | INFO     | [TEST] ▶ OPEN BUY | entry=$71,911.58 | size=0.0976 BTC | lev=7x | SL=$71,880.80 TP=$71,957.80 | heat=+0.2584 edge=0.2584 | balance=$1002.93
+09:08:37 | DEBUG    | [TEST] Signals at entry: ema_momentum=+0.577 | rsi_reversion=-0.461 | orderbook_imbalance=-0.988 | volume_delta=+0.407 | volatility_regime=+0.500 | funding_rate=+0.926
+09:08:37 | DEBUG    | [Wolf] Trade opened: trade-20260408090837-okx
+09:08:48 | DEBUG    | Heat=0.236 | Edge=0.236 | Dir=LONG | ema_momentum=0.58 rsi_reversion=-0.44 orderbook_imbalance=-0.32 volume_delta=0.41 volatility_regime=0.50 funding_rate=0.93
+09:08:48 | INFO     | [TEST] Price=$71,888.00 | Heat=+0.2361 | Edge=0.2361 | LONG | Balance=$1002.93 | Signals: ema=+0.58 rsi=-0.44 orderbook=-0.32 volume=+0.41 volatility=+0.50 funding=+0.93
+09:08:48 | DEBUG    | [TEST] HOLDING LONG | entry=$71,911.58 current=$71,888.00 | unrealised PnL: -0.23% | SL=$71,880.80 TP=$71,957.80 | edge=0.236
+09:08:59 | DEBUG    | Heat=0.399 | Edge=0.399 | Dir=LONG | ema_momentum=0.58 rsi_reversion=-0.17 orderbook_imbalance=1.00 volume_delta=0.41 volatility_regime=0.50 funding_rate=0.93
+09:08:59 | INFO     | [TEST] Price=$71,905.00 | Heat=+0.3989 | Edge=0.3989 | LONG | Balance=$1002.93 | Signals: ema=+0.58 rsi=-0.17 orderbook=+1.00 volume=+0.41 volatility=+0.50 funding=+0.93
+09:08:59 | DEBUG    | [TEST] HOLDING LONG | entry=$71,911.58 current=$71,905.00 | unrealised PnL: -0.06% | SL=$71,880.80 TP=$71,957.80 | edge=0.399
+09:09:10 | DEBUG    | Heat=0.468 | Edge=0.468 | Dir=LONG | ema_momentum=0.58 rsi_reversion=-0.46 orderbook_imbalance=1.00 volume_delta=0.39 volatility_regime=0.50 funding_rate=0.93
+09:09:10 | INFO     | [TEST] Price=$71,900.70 | Heat=+0.4681 | Edge=0.4681 | LONG | Balance=$1002.93 | Signals: ema=+0.58 rsi=-0.46 orderbook=+1.00 volume=+0.39 volatility=+0.50 funding=+0.93
+09:09:10 | DEBUG    | [TEST] HOLDING LONG | entry=$71,911.58 current=$71,900.70 | unrealised PnL: -0.11% | SL=$71,880.80 TP=$71,957.80 | edge=0.468
+09:09:21 | DEBUG    | Heat=0.530 | Edge=0.530 | Dir=LONG | ema_momentum=0.57 rsi_reversion=-0.09 orderbook_imbalance=1.00 volume_delta=0.40 volatility_regime=0.50 funding_rate=0.93
+09:09:21 | INFO     | [TEST] Price=$71,860.00 | Heat=+0.5296 | Edge=0.5296 | LONG | Balance=$1002.93 | Signals: ema=+0.57 rsi=-0.09 orderbook=+1.00 volume=+0.40 volatility=+0.50 funding=+0.93
+09:09:21 | INFO     | [TEST] ✗ STOP LOSS HIT | price=$71,860.00 crossed SL=$71,880.80
+09:09:21 | INFO     | [TEST] ■ CLOSE LONG (stop_loss) | entry=$71,911.58 → exit=$71,880.80 | PnL=-0.30% (-3.00 USD) | balance=$999.93 | session: 4W/6L (40% WR) total=-0.0%
+09:09:21 | INFO     | [Wolf] Trade logged: trade-20260408090837-okx | BUY BTC/USDT:USDT | exit=stop_loss | -3.00 USD | dur=44s
+09:09:21 | INFO     | Trade #10 PnL: -3.0049 | Session PnL: -0.0745
+09:09:32 | DEBUG    | Heat=0.531 | Edge=0.531 | Dir=LONG | ema_momentum=0.58 rsi_reversion=-0.18 orderbook_imbalance=0.77 volume_delta=0.41 volatility_regime=0.50 funding_rate=0.90
+09:09:32 | INFO     | [TEST] Price=$71,880.80 | Heat=+0.5313 | Edge=0.5313 | LONG | Balance=$999.93 | Signals: ema=+0.58 rsi=-0.18 orderbook=+0.77 volume=+0.41 volatility=+0.50 funding=+0.90
+09:09:32 | WARNING  | Day-start balance is zero, cannot evaluate drawdown
+09:09:32 | DEBUG    | Leverage: 11x (edge=0.531)
+09:09:32 | DEBUG    | Size: 0.1530 BTC | risk=$3.00 | stop_dist=$19.60
+09:09:32 | INFO     | [TEST] ▶ OPEN BUY | entry=$71,895.18 | size=0.1530 BTC | lev=11x | SL=$71,875.60 TP=$71,924.60 | heat=+0.5313 edge=0.5313 | balance=$999.93
+09:09:32 | DEBUG    | [TEST] Signals at entry: ema_momentum=+0.579 | rsi_reversion=-0.182 | orderbook_imbalance=+0.773 | volume_delta=+0.411 | volatility_regime=+0.500 | funding_rate=+0.904
+09:09:32 | DEBUG    | [Wolf] Trade opened: trade-20260408090932-okx
+09:09:44 | DEBUG    | Heat=0.545 | Edge=0.545 | Dir=LONG | ema_momentum=0.57 rsi_reversion=-0.08 orderbook_imbalance=0.83 volume_delta=0.41 volatility_regime=0.50 funding_rate=0.90
+09:09:44 | INFO     | [TEST] Price=$71,854.50 | Heat=+0.5447 | Edge=0.5447 | LONG | Balance=$999.93 | Signals: ema=+0.57 rsi=-0.08 orderbook=+0.83 volume=+0.41 volatility=+0.50 funding=+0.90
+09:09:44 | INFO     | [TEST] ✗ STOP LOSS HIT | price=$71,854.50 crossed SL=$71,875.60
+09:09:44 | INFO     | [TEST] ■ CLOSE LONG (stop_loss) | entry=$71,895.18 → exit=$71,875.60 | PnL=-0.30% (-2.99 USD) | balance=$996.93 | session: 4W/7L (36% WR) total=-0.3%
+09:09:44 | INFO     | [Wolf] Trade logged: trade-20260408090932-okx | BUY BTC/USDT:USDT | exit=stop_loss | -2.99 USD | dur=11s
+09:09:44 | INFO     | Trade #11 PnL: -2.9949 | Session PnL: -3.0694
+09:09:55 | DEBUG    | Heat=0.525 | Edge=0.525 | Dir=LONG | ema_momentum=0.56 rsi_reversion=-0.05 orderbook_imbalance=0.62 volume_delta=0.44 volatility_regime=0.30 funding_rate=0.90
+09:09:55 | INFO     | [TEST] Price=$71,836.00 | Heat=+0.5246 | Edge=0.5246 | LONG | Balance=$996.93 | Signals: ema=+0.56 rsi=-0.05 orderbook=+0.62 volume=+0.44 volatility=+0.30 funding=+0.90
+09:09:55 | WARNING  | Day-start balance is zero, cannot evaluate drawdown
+09:09:55 | DEBUG    | Leverage: 11x (edge=0.525)
+09:09:55 | DEBUG    | Size: 0.1527 BTC | risk=$2.99 | stop_dist=$19.59
+09:09:55 | INFO     | [TEST] ▶ OPEN BUY | entry=$71,850.37 | size=0.1527 BTC | lev=11x | SL=$71,830.80 TP=$71,879.80 | heat=+0.5246 edge=0.5246 | balance=$996.93
+09:09:55 | DEBUG    | [TEST] Signals at entry: ema_momentum=+0.565 | rsi_reversion=-0.047 | orderbook_imbalance=+0.616 | volume_delta=+0.442 | volatility_regime=+0.300 | funding_rate=+0.904
+09:09:55 | DEBUG    | [Wolf] Trade opened: trade-20260408090955-okx
+09:10:06 | DEBUG    | Heat=0.544 | Edge=0.544 | Dir=LONG | ema_momentum=0.56 rsi_reversion=-0.06 orderbook_imbalance=0.90 volume_delta=0.35 volatility_regime=0.50 funding_rate=0.90
+09:10:06 | INFO     | [TEST] Price=$71,845.90 | Heat=+0.5440 | Edge=0.5440 | LONG | Balance=$996.93 | Signals: ema=+0.56 rsi=-0.06 orderbook=+0.90 volume=+0.35 volatility=+0.50 funding=+0.90
+09:10:06 | DEBUG    | [TEST] HOLDING LONG | entry=$71,850.37 current=$71,845.90 | unrealised PnL: -0.07% | SL=$71,830.80 TP=$71,879.80 | edge=0.544
+09:10:17 | DEBUG    | Heat=0.447 | Edge=0.447 | Dir=LONG | ema_momentum=0.56 rsi_reversion=-0.07 orderbook_imbalance=0.01 volume_delta=0.36 volatility_regime=0.50 funding_rate=0.88
+09:10:17 | INFO     | [TEST] Price=$71,851.40 | Heat=+0.4472 | Edge=0.4472 | LONG | Balance=$996.93 | Signals: ema=+0.56 rsi=-0.07 orderbook=+0.01 volume=+0.36 volatility=+0.50 funding=+0.88
+09:10:17 | DEBUG    | [TEST] HOLDING LONG | entry=$71,850.37 current=$71,851.40 | unrealised PnL: +0.02% | SL=$71,830.80 TP=$71,879.80 | edge=0.447
+09:10:28 | DEBUG    | Heat=0.512 | Edge=0.512 | Dir=LONG | ema_momentum=0.56 rsi_reversion=-0.06 orderbook_imbalance=0.99 volume_delta=0.36 volatility_regime=0.50 funding_rate=0.88
+09:10:28 | INFO     | [TEST] Price=$71,847.00 | Heat=+0.5118 | Edge=0.5118 | LONG | Balance=$996.93 | Signals: ema=+0.56 rsi=-0.06 orderbook=+0.99 volume=+0.36 volatility=+0.50 funding=+0.88
+09:10:28 | DEBUG    | [TEST] HOLDING LONG | entry=$71,850.37 current=$71,847.00 | unrealised PnL: -0.05% | SL=$71,830.80 TP=$71,879.80 | edge=0.512
+09:10:39 | DEBUG    | Heat=0.538 | Edge=0.538 | Dir=LONG | ema_momentum=0.56 rsi_reversion=-0.09 orderbook_imbalance=0.93 volume_delta=0.36 volatility_regime=0.50 funding_rate=0.88
+09:10:39 | INFO     | [TEST] Price=$71,847.60 | Heat=+0.5385 | Edge=0.5385 | LONG | Balance=$996.93 | Signals: ema=+0.56 rsi=-0.09 orderbook=+0.93 volume=+0.36 volatility=+0.50 funding=+0.88
+09:10:39 | DEBUG    | [TEST] HOLDING LONG | entry=$71,850.37 current=$71,847.60 | unrealised PnL: -0.04% | SL=$71,830.80 TP=$71,879.80 | edge=0.538
+09:10:50 | DEBUG    | Heat=0.438 | Edge=0.438 | Dir=LONG | ema_momentum=0.56 rsi_reversion=-0.07 orderbook_imbalance=-0.04 volume_delta=0.37 volatility_regime=0.50 funding_rate=0.88
+09:10:50 | INFO     | [TEST] Price=$71,851.70 | Heat=+0.4385 | Edge=0.4385 | LONG | Balance=$996.93 | Signals: ema=+0.56 rsi=-0.07 orderbook=-0.04 volume=+0.37 volatility=+0.50 funding=+0.88
+09:10:50 | DEBUG    | [TEST] HOLDING LONG | entry=$71,850.37 current=$71,851.70 | unrealised PnL: +0.02% | SL=$71,830.80 TP=$71,879.80 | edge=0.438
+09:11:02 | DEBUG    | Heat=0.495 | Edge=0.495 | Dir=LONG | ema_momentum=0.56 rsi_reversion=-0.08 orderbook_imbalance=0.92 volume_delta=0.41 volatility_regime=0.30 funding_rate=0.88
+09:11:02 | INFO     | [TEST] Price=$71,860.30 | Heat=+0.4953 | Edge=0.4953 | LONG | Balance=$996.93 | Signals: ema=+0.56 rsi=-0.08 orderbook=+0.92 volume=+0.41 volatility=+0.30 funding=+0.88
+09:11:02 | DEBUG    | [TEST] HOLDING LONG | entry=$71,850.37 current=$71,860.30 | unrealised PnL: +0.15% | SL=$71,830.80 TP=$71,879.80 | edge=0.495
+09:11:13 | DEBUG    | Heat=0.377 | Edge=0.377 | Dir=LONG | ema_momentum=0.55 rsi_reversion=-0.06 orderbook_imbalance=-0.32 volume_delta=0.34 volatility_regime=0.50 funding_rate=0.88
+09:11:13 | INFO     | [TEST] Price=$71,853.80 | Heat=+0.3773 | Edge=0.3773 | LONG | Balance=$996.93 | Signals: ema=+0.55 rsi=-0.06 orderbook=-0.32 volume=+0.34 volatility=+0.50 funding=+0.88
+09:11:13 | DEBUG    | [TEST] HOLDING LONG | entry=$71,850.37 current=$71,853.80 | unrealised PnL: +0.05% | SL=$71,830.80 TP=$71,879.80 | edge=0.377
+09:11:24 | DEBUG    | Heat=0.385 | Edge=0.385 | Dir=LONG | ema_momentum=0.55 rsi_reversion=-0.08 orderbook_imbalance=0.34 volume_delta=0.34 volatility_regime=0.30 funding_rate=0.88
+09:11:24 | INFO     | [TEST] Price=$71,863.20 | Heat=+0.3855 | Edge=0.3855 | LONG | Balance=$996.93 | Signals: ema=+0.55 rsi=-0.08 orderbook=+0.34 volume=+0.34 volatility=+0.30 funding=+0.88
+09:11:24 | DEBUG    | [TEST] HOLDING LONG | entry=$71,850.37 current=$71,863.20 | unrealised PnL: +0.20% | SL=$71,830.80 TP=$71,879.80 | edge=0.385
+09:11:35 | DEBUG    | Heat=0.308 | Edge=0.308 | Dir=LONG | ema_momentum=0.55 rsi_reversion=-0.08 orderbook_imbalance=-0.35 volume_delta=0.36 volatility_regime=0.30 funding_rate=0.86
+09:11:35 | INFO     | [TEST] Price=$71,867.00 | Heat=+0.3079 | Edge=0.3079 | LONG | Balance=$996.93 | Signals: ema=+0.55 rsi=-0.08 orderbook=-0.35 volume=+0.36 volatility=+0.30 funding=+0.86
+09:11:35 | DEBUG    | [TEST] HOLDING LONG | entry=$71,850.37 current=$71,867.00 | unrealised PnL: +0.25% | SL=$71,830.80 TP=$71,879.80 | edge=0.308
+09:11:46 | DEBUG    | Heat=0.346 | Edge=0.346 | Dir=LONG | ema_momentum=0.55 rsi_reversion=-0.09 orderbook_imbalance=0.31 volume_delta=0.38 volatility_regime=0.30 funding_rate=0.86
+09:11:46 | INFO     | [TEST] Price=$71,854.50 | Heat=+0.3459 | Edge=0.3459 | LONG | Balance=$996.93 | Signals: ema=+0.55 rsi=-0.09 orderbook=+0.31 volume=+0.38 volatility=+0.30 funding=+0.86
+09:11:46 | DEBUG    | [TEST] HOLDING LONG | entry=$71,850.37 current=$71,854.50 | unrealised PnL: +0.06% | SL=$71,830.80 TP=$71,879.80 | edge=0.346
+09:11:58 | DEBUG    | Heat=0.449 | Edge=0.449 | Dir=LONG | ema_momentum=0.55 rsi_reversion=-0.07 orderbook_imbalance=1.00 volume_delta=0.36 volatility_regime=0.30 funding_rate=0.86
+09:11:58 | INFO     | [TEST] Price=$71,854.50 | Heat=+0.4489 | Edge=0.4489 | LONG | Balance=$996.93 | Signals: ema=+0.55 rsi=-0.07 orderbook=+1.00 volume=+0.36 volatility=+0.30 funding=+0.86
+09:11:58 | DEBUG    | [TEST] HOLDING LONG | entry=$71,850.37 current=$71,854.50 | unrealised PnL: +0.06% | SL=$71,830.80 TP=$71,879.80 | edge=0.449
+09:12:09 | DEBUG    | Heat=0.425 | Edge=0.425 | Dir=LONG | ema_momentum=0.55 rsi_reversion=-0.08 orderbook_imbalance=0.34 volume_delta=0.29 volatility_regime=0.50 funding_rate=0.86
+09:12:09 | INFO     | [TEST] Price=$71,862.70 | Heat=+0.4247 | Edge=0.4247 | LONG | Balance=$996.93 | Signals: ema=+0.55 rsi=-0.08 orderbook=+0.34 volume=+0.29 volatility=+0.50 funding=+0.86
+09:12:09 | DEBUG    | [TEST] HOLDING LONG | entry=$71,850.37 current=$71,862.70 | unrealised PnL: +0.19% | SL=$71,830.80 TP=$71,879.80 | edge=0.425
+09:12:20 | DEBUG    | Heat=0.457 | Edge=0.457 | Dir=LONG | ema_momentum=0.55 rsi_reversion=-0.07 orderbook_imbalance=0.69 volume_delta=0.32 volatility_regime=0.50 funding_rate=0.86
+09:12:20 | INFO     | [TEST] Price=$71,854.90 | Heat=+0.4570 | Edge=0.4570 | LONG | Balance=$996.93 | Signals: ema=+0.55 rsi=-0.07 orderbook=+0.69 volume=+0.32 volatility=+0.50 funding=+0.86
+09:12:20 | DEBUG    | [TEST] HOLDING LONG | entry=$71,850.37 current=$71,854.90 | unrealised PnL: +0.07% | SL=$71,830.80 TP=$71,879.80 | edge=0.457
+09:12:31 | DEBUG    | Heat=0.470 | Edge=0.470 | Dir=LONG | ema_momentum=0.55 rsi_reversion=-0.06 orderbook_imbalance=0.67 volume_delta=0.31 volatility_regime=0.50 funding_rate=0.84
+09:12:31 | INFO     | [TEST] Price=$71,852.70 | Heat=+0.4704 | Edge=0.4704 | LONG | Balance=$996.93 | Signals: ema=+0.55 rsi=-0.06 orderbook=+0.67 volume=+0.31 volatility=+0.50 funding=+0.84
+09:12:31 | DEBUG    | [TEST] HOLDING LONG | entry=$71,850.37 current=$71,852.70 | unrealised PnL: +0.04% | SL=$71,830.80 TP=$71,879.80 | edge=0.470
+09:12:43 | DEBUG    | Heat=0.298 | Edge=0.298 | Dir=LONG | ema_momentum=0.55 rsi_reversion=-0.06 orderbook_imbalance=-0.83 volume_delta=0.31 volatility_regime=0.50 funding_rate=0.84
+09:12:43 | INFO     | [TEST] Price=$71,852.70 | Heat=+0.2980 | Edge=0.2980 | LONG | Balance=$996.93 | Signals: ema=+0.55 rsi=-0.06 orderbook=-0.83 volume=+0.31 volatility=+0.50 funding=+0.84
+09:12:43 | DEBUG    | [TEST] HOLDING LONG | entry=$71,850.37 current=$71,852.70 | unrealised PnL: +0.04% | SL=$71,830.80 TP=$71,879.80 | edge=0.298
+09:12:54 | DEBUG    | Heat=0.201 | Edge=0.201 | Dir=LONG | ema_momentum=0.54 rsi_reversion=-0.06 orderbook_imbalance=-0.85 volume_delta=0.31 volatility_regime=0.50 funding_rate=0.84
+09:12:54 | INFO     | [TEST] Price=$71,852.70 | Heat=+0.2010 | Edge=0.2010 | LONG | Balance=$996.93 | Signals: ema=+0.54 rsi=-0.06 orderbook=-0.85 volume=+0.31 volatility=+0.50 funding=+0.84
+09:12:54 | DEBUG    | [TEST] HOLDING LONG | entry=$71,850.37 current=$71,852.70 | unrealised PnL: +0.04% | SL=$71,830.80 TP=$71,879.80 | edge=0.201
+09:13:05 | DEBUG    | Heat=0.206 | Edge=0.206 | Dir=LONG | ema_momentum=0.54 rsi_reversion=-0.04 orderbook_imbalance=-0.44 volume_delta=0.42 volatility_regime=0.50 funding_rate=0.84
+09:13:05 | INFO     | [TEST] Price=$71,838.00 | Heat=+0.2064 | Edge=0.2064 | LONG | Balance=$996.93 | Signals: ema=+0.54 rsi=-0.04 orderbook=-0.44 volume=+0.42 volatility=+0.50 funding=+0.84
+09:13:05 | DEBUG    | [TEST] HOLDING LONG | entry=$71,850.37 current=$71,838.00 | unrealised PnL: -0.19% | SL=$71,830.80 TP=$71,879.80 | edge=0.206
+09:13:16 | DEBUG    | Heat=0.258 | Edge=0.258 | Dir=LONG | ema_momentum=0.54 rsi_reversion=-0.06 orderbook_imbalance=-0.05 volume_delta=0.45 volatility_regime=0.50 funding_rate=0.84
+09:13:16 | INFO     | [TEST] Price=$71,825.90 | Heat=+0.2584 | Edge=0.2584 | LONG | Balance=$996.93 | Signals: ema=+0.54 rsi=-0.06 orderbook=-0.05 volume=+0.45 volatility=+0.50 funding=+0.84
+09:13:16 | INFO     | [TEST] ✗ STOP LOSS HIT | price=$71,825.90 crossed SL=$71,830.80
+09:13:16 | INFO     | [TEST] ■ CLOSE LONG (stop_loss) | entry=$71,850.37 → exit=$71,830.80 | PnL=-0.30% (-2.99 USD) | balance=$993.94 | session: 4W/8L (33% WR) total=-0.6%
+09:13:16 | INFO     | [Wolf] Trade logged: trade-20260408090955-okx | BUY BTC/USDT:USDT | exit=stop_loss | -2.99 USD | dur=201s
+09:13:16 | INFO     | Trade #12 PnL: -2.9865 | Session PnL: -6.0559
+09:13:27 | DEBUG    | Heat=0.282 | Edge=0.282 | Dir=LONG | ema_momentum=0.53 rsi_reversion=-0.01 orderbook_imbalance=-0.18 volume_delta=0.63 volatility_regime=0.30 funding_rate=0.82
+09:13:27 | INFO     | [TEST] Price=$71,822.10 | Heat=+0.2822 | Edge=0.2822 | LONG | Balance=$993.94 | Signals: ema=+0.53 rsi=-0.01 orderbook=-0.18 volume=+0.63 volatility=+0.30 funding=+0.82
+09:13:27 | WARNING  | Day-start balance is zero, cannot evaluate drawdown
+09:13:27 | DEBUG    | Leverage: 7x (edge=0.282)
+09:13:27 | DEBUG    | Size: 0.0969 BTC | risk=$2.98 | stop_dist=$30.78
+09:13:28 | INFO     | [TEST] ▶ OPEN BUY | entry=$71,836.46 | size=0.0969 BTC | lev=7x | SL=$71,805.70 TP=$71,882.60 | heat=+0.2822 edge=0.2822 | balance=$993.94
+09:13:28 | DEBUG    | [TEST] Signals at entry: ema_momentum=+0.533 | rsi_reversion=-0.014 | orderbook_imbalance=-0.183 | volume_delta=+0.632 | volatility_regime=+0.300 | funding_rate=+0.819
+09:13:28 | DEBUG    | [Wolf] Trade opened: trade-20260408091328-okx
+09:13:39 | DEBUG    | Heat=0.436 | Edge=0.436 | Dir=LONG | ema_momentum=0.53 rsi_reversion=-0.01 orderbook_imbalance=0.99 volume_delta=0.64 volatility_regime=0.30 funding_rate=0.82
+09:13:39 | INFO     | [TEST] Price=$71,821.70 | Heat=+0.4364 | Edge=0.4364 | LONG | Balance=$993.94 | Signals: ema=+0.53 rsi=-0.01 orderbook=+0.99 volume=+0.64 volatility=+0.30 funding=+0.82
+09:13:39 | DEBUG    | [TEST] HOLDING LONG | entry=$71,836.46 current=$71,821.70 | unrealised PnL: -0.14% | SL=$71,805.70 TP=$71,882.60 | edge=0.436
+09:13:50 | DEBUG    | Heat=0.402 | Edge=0.402 | Dir=LONG | ema_momentum=0.53 rsi_reversion=-0.02 orderbook_imbalance=-0.00 volume_delta=0.64 volatility_regime=0.30 funding_rate=0.82
+09:13:50 | INFO     | [TEST] Price=$71,824.60 | Heat=+0.4022 | Edge=0.4022 | LONG | Balance=$993.94 | Signals: ema=+0.53 rsi=-0.02 orderbook=-0.00 volume=+0.64 volatility=+0.30 funding=+0.82
+09:13:50 | DEBUG    | [TEST] HOLDING LONG | entry=$71,836.46 current=$71,824.60 | unrealised PnL: -0.12% | SL=$71,805.70 TP=$71,882.60 | edge=0.402
+09:14:01 | DEBUG    | Heat=0.484 | Edge=0.484 | Dir=LONG | ema_momentum=0.53 rsi_reversion=-0.02 orderbook_imbalance=0.83 volume_delta=0.64 volatility_regime=0.30 funding_rate=0.82
+09:14:01 | INFO     | [TEST] Price=$71,825.40 | Heat=+0.4836 | Edge=0.4836 | LONG | Balance=$993.94 | Signals: ema=+0.53 rsi=-0.02 orderbook=+0.83 volume=+0.64 volatility=+0.30 funding=+0.82
+09:14:01 | DEBUG    | [TEST] HOLDING LONG | entry=$71,836.46 current=$71,825.40 | unrealised PnL: -0.11% | SL=$71,805.70 TP=$71,882.60 | edge=0.484
+09:14:12 | DEBUG    | Heat=0.452 | Edge=0.452 | Dir=LONG | ema_momentum=0.53 rsi_reversion=-0.02 orderbook_imbalance=0.44 volume_delta=0.32 volatility_regime=0.30 funding_rate=0.82
+09:14:12 | INFO     | [TEST] Price=$71,822.70 | Heat=+0.4517 | Edge=0.4517 | LONG | Balance=$993.94 | Signals: ema=+0.53 rsi=-0.02 orderbook=+0.44 volume=+0.32 volatility=+0.30 funding=+0.82
+09:14:12 | DEBUG    | [TEST] HOLDING LONG | entry=$71,836.46 current=$71,822.70 | unrealised PnL: -0.13% | SL=$71,805.70 TP=$71,882.60 | edge=0.452
+09:14:23 | DEBUG    | Heat=0.386 | Edge=0.386 | Dir=LONG | ema_momentum=0.52 rsi_reversion=0.00 orderbook_imbalance=0.03 volume_delta=0.32 volatility_regime=0.30 funding_rate=0.82
+09:14:23 | INFO     | [TEST] Price=$71,813.80 | Heat=+0.3857 | Edge=0.3857 | LONG | Balance=$993.94 | Signals: ema=+0.52 rsi=+0.00 orderbook=+0.03 volume=+0.32 volatility=+0.30 funding=+0.82
+09:14:23 | DEBUG    | [TEST] HOLDING LONG | entry=$71,836.46 current=$71,813.80 | unrealised PnL: -0.22% | SL=$71,805.70 TP=$71,882.60 | edge=0.386
+09:14:34 | DEBUG    | Heat=0.460 | Edge=0.460 | Dir=LONG | ema_momentum=0.52 rsi_reversion=-0.00 orderbook_imbalance=0.96 volume_delta=0.32 volatility_regime=0.30 funding_rate=0.80
+09:14:34 | INFO     | [TEST] Price=$71,815.10 | Heat=+0.4596 | Edge=0.4596 | LONG | Balance=$993.94 | Signals: ema=+0.52 rsi=-0.00 orderbook=+0.96 volume=+0.32 volatility=+0.30 funding=+0.80
+09:14:34 | DEBUG    | [TEST] HOLDING LONG | entry=$71,836.46 current=$71,815.10 | unrealised PnL: -0.21% | SL=$71,805.70 TP=$71,882.60 | edge=0.460
+09:14:45 | DEBUG    | Heat=0.449 | Edge=0.449 | Dir=LONG | ema_momentum=0.52 rsi_reversion=0.00 orderbook_imbalance=0.53 volume_delta=0.32 volatility_regime=0.30 funding_rate=0.80
+09:14:45 | INFO     | [TEST] Price=$71,811.50 | Heat=+0.4489 | Edge=0.4489 | LONG | Balance=$993.94 | Signals: ema=+0.52 rsi=+0.00 orderbook=+0.53 volume=+0.32 volatility=+0.30 funding=+0.80
+09:14:45 | DEBUG    | [TEST] HOLDING LONG | entry=$71,836.46 current=$71,811.50 | unrealised PnL: -0.24% | SL=$71,805.70 TP=$71,882.60 | edge=0.449
+09:14:57 | DEBUG    | Heat=0.496 | Edge=0.496 | Dir=LONG | ema_momentum=0.52 rsi_reversion=0.00 orderbook_imbalance=0.97 volume_delta=0.32 volatility_regime=0.30 funding_rate=0.80
+09:14:57 | INFO     | [TEST] Price=$71,811.50 | Heat=+0.4959 | Edge=0.4959 | LONG | Balance=$993.94 | Signals: ema=+0.52 rsi=+0.00 orderbook=+0.97 volume=+0.32 volatility=+0.30 funding=+0.80
+09:14:57 | DEBUG    | [TEST] HOLDING LONG | entry=$71,836.46 current=$71,811.50 | unrealised PnL: -0.24% | SL=$71,805.70 TP=$71,882.60 | edge=0.496
+09:15:08 | DEBUG    | Heat=0.403 | Edge=0.403 | Dir=LONG | ema_momentum=0.52 rsi_reversion=0.00 orderbook_imbalance=-0.03 volume_delta=0.27 volatility_regime=0.50 funding_rate=0.80
+09:15:08 | INFO     | [TEST] Price=$71,810.60 | Heat=+0.4028 | Edge=0.4028 | LONG | Balance=$993.94 | Signals: ema=+0.52 rsi=+0.00 orderbook=-0.03 volume=+0.27 volatility=+0.50 funding=+0.80
+09:15:08 | DEBUG    | [TEST] HOLDING LONG | entry=$71,836.46 current=$71,810.60 | unrealised PnL: -0.25% | SL=$71,805.70 TP=$71,882.60 | edge=0.403
+09:15:19 | DEBUG    | Heat=0.468 | Edge=0.468 | Dir=LONG | ema_momentum=0.52 rsi_reversion=-0.03 orderbook_imbalance=0.96 volume_delta=0.28 volatility_regime=0.50 funding_rate=0.78
+09:15:19 | INFO     | [TEST] Price=$71,802.10 | Heat=+0.4682 | Edge=0.4682 | LONG | Balance=$993.94 | Signals: ema=+0.52 rsi=-0.03 orderbook=+0.96 volume=+0.28 volatility=+0.50 funding=+0.78
+09:15:19 | INFO     | [TEST] ✗ STOP LOSS HIT | price=$71,802.10 crossed SL=$71,805.70
+09:15:19 | INFO     | [TEST] ■ CLOSE LONG (stop_loss) | entry=$71,836.46 → exit=$71,805.70 | PnL=-0.30% (-2.98 USD) | balance=$990.96 | session: 4W/9L (31% WR) total=-0.9%
+09:15:19 | INFO     | [Wolf] Trade logged: trade-20260408091328-okx | BUY BTC/USDT:USDT | exit=stop_loss | -2.98 USD | dur=111s
+09:15:19 | INFO     | Trade #13 PnL: -2.9796 | Session PnL: -9.0355
+09:15:30 | DEBUG    | Heat=0.499 | Edge=0.499 | Dir=LONG | ema_momentum=0.51 rsi_reversion=0.03 orderbook_imbalance=0.94 volume_delta=0.28 volatility_regime=0.30 funding_rate=0.78
+09:15:30 | INFO     | [TEST] Price=$71,790.50 | Heat=+0.4987 | Edge=0.4987 | LONG | Balance=$990.96 | Signals: ema=+0.51 rsi=+0.03 orderbook=+0.94 volume=+0.28 volatility=+0.30 funding=+0.78
+09:15:30 | WARNING  | Day-start balance is zero, cannot evaluate drawdown
+09:15:30 | DEBUG    | Leverage: 10x (edge=0.499)
+09:15:30 | DEBUG    | Size: 0.1380 BTC | risk=$2.97 | stop_dist=$21.54
+09:15:30 | INFO     | [TEST] ▶ OPEN BUY | entry=$71,804.86 | size=0.1380 BTC | lev=10x | SL=$71,783.30 TP=$71,837.20 | heat=+0.4987 edge=0.4987 | balance=$990.96
+09:15:30 | DEBUG    | [TEST] Signals at entry: ema_momentum=+0.513 | rsi_reversion=+0.028 | orderbook_imbalance=+0.936 | volume_delta=+0.284 | volatility_regime=+0.300 | funding_rate=+0.777
+09:15:30 | DEBUG    | [Wolf] Trade opened: trade-20260408091530-okx
+09:15:41 | DEBUG    | Heat=0.512 | Edge=0.512 | Dir=LONG | ema_momentum=0.51 rsi_reversion=0.06 orderbook_imbalance=0.88 volume_delta=0.30 volatility_regime=0.30 funding_rate=0.78
+09:15:41 | INFO     | [TEST] Price=$71,777.10 | Heat=+0.5119 | Edge=0.5119 | LONG | Balance=$990.96 | Signals: ema=+0.51 rsi=+0.06 orderbook=+0.88 volume=+0.30 volatility=+0.30 funding=+0.78
+09:15:41 | INFO     | [TEST] ✗ STOP LOSS HIT | price=$71,777.10 crossed SL=$71,783.30
+09:15:41 | INFO     | [TEST] ■ CLOSE LONG (stop_loss) | entry=$71,804.86 → exit=$71,783.30 | PnL=-0.30% (-2.98 USD) | balance=$987.99 | session: 4W/10L (29% WR) total=-1.2%
+09:15:41 | INFO     | [Wolf] Trade logged: trade-20260408091530-okx | BUY BTC/USDT:USDT | exit=stop_loss | -2.98 USD | dur=11s
+09:15:41 | INFO     | Trade #14 PnL: -2.9752 | Session PnL: -12.0107
+09:15:52 | DEBUG    | Heat=0.514 | Edge=0.514 | Dir=LONG | ema_momentum=0.51 rsi_reversion=0.06 orderbook_imbalance=0.84 volume_delta=0.30 volatility_regime=0.30 funding_rate=0.78
+09:15:52 | INFO     | [TEST] Price=$71,769.60 | Heat=+0.5143 | Edge=0.5143 | LONG | Balance=$987.99 | Signals: ema=+0.51 rsi=+0.06 orderbook=+0.84 volume=+0.30 volatility=+0.30 funding=+0.78
+09:15:52 | WARNING  | Day-start balance is zero, cannot evaluate drawdown
+09:15:52 | DEBUG    | Leverage: 11x (edge=0.514)
+09:15:52 | DEBUG    | Size: 0.1514 BTC | risk=$2.96 | stop_dist=$19.57
+09:15:52 | INFO     | [TEST] ▶ OPEN BUY | entry=$71,783.95 | size=0.1514 BTC | lev=11x | SL=$71,764.40 TP=$71,813.30 | heat=+0.5143 edge=0.5143 | balance=$987.99
+09:15:52 | DEBUG    | [TEST] Signals at entry: ema_momentum=+0.508 | rsi_reversion=+0.065 | orderbook_imbalance=+0.835 | volume_delta=+0.304 | volatility_regime=+0.300 | funding_rate=+0.777
+09:15:52 | DEBUG    | [Wolf] Trade opened: trade-20260408091552-okx
+09:16:04 | DEBUG    | Heat=0.452 | Edge=0.452 | Dir=LONG | ema_momentum=0.20 rsi_reversion=0.06 orderbook_imbalance=1.00 volume_delta=-0.37 volatility_regime=0.50 funding_rate=0.78
+09:16:04 | INFO     | [TEST] Price=$71,772.80 | Heat=+0.4523 | Edge=0.4523 | LONG | Balance=$987.99 | Signals: ema=+0.20 rsi=+0.06 orderbook=+1.00 volume=-0.37 volatility=+0.50 funding=+0.78
+09:16:04 | DEBUG    | [TEST] HOLDING LONG | entry=$71,783.95 current=$71,772.80 | unrealised PnL: -0.17% | SL=$71,764.40 TP=$71,813.30 | edge=0.452
+09:16:15 | DEBUG    | Heat=0.413 | Edge=0.413 | Dir=LONG | ema_momentum=0.20 rsi_reversion=0.07 orderbook_imbalance=0.95 volume_delta=-0.37 volatility_regime=0.50 funding_rate=0.78
+09:16:15 | INFO     | [TEST] Price=$71,766.70 | Heat=+0.4129 | Edge=0.4129 | LONG | Balance=$987.99 | Signals: ema=+0.20 rsi=+0.07 orderbook=+0.95 volume=-0.37 volatility=+0.50 funding=+0.78
+09:16:15 | DEBUG    | [TEST] HOLDING LONG | entry=$71,783.95 current=$71,766.70 | unrealised PnL: -0.26% | SL=$71,764.40 TP=$71,813.30 | edge=0.413
+09:16:26 | DEBUG    | Heat=0.379 | Edge=0.379 | Dir=LONG | ema_momentum=0.20 rsi_reversion=0.08 orderbook_imbalance=0.90 volume_delta=-0.44 volatility_regime=0.50 funding_rate=0.78
+09:16:26 | INFO     | [TEST] Price=$71,760.40 | Heat=+0.3788 | Edge=0.3788 | LONG | Balance=$987.99 | Signals: ema=+0.20 rsi=+0.08 orderbook=+0.90 volume=-0.44 volatility=+0.50 funding=+0.78
+09:16:26 | INFO     | [TEST] ✗ STOP LOSS HIT | price=$71,760.40 crossed SL=$71,764.40
+09:16:26 | INFO     | [TEST] ■ CLOSE LONG (stop_loss) | entry=$71,783.95 → exit=$71,764.40 | PnL=-0.30% (-2.96 USD) | balance=$985.03 | session: 4W/11L (27% WR) total=-1.5%
+09:16:26 | INFO     | [Wolf] Trade logged: trade-20260408091552-okx | BUY BTC/USDT:USDT | exit=stop_loss | -2.96 USD | dur=34s
+09:16:26 | INFO     | Trade #15 PnL: -2.9604 | Session PnL: -14.9711
+09:16:38 | DEBUG    | Heat=0.252 | Edge=0.252 | Dir=LONG | ema_momentum=0.20 rsi_reversion=0.08 orderbook_imbalance=0.01 volume_delta=-0.44 volatility_regime=0.50 funding_rate=0.76
+09:16:38 | INFO     | [TEST] Price=$71,760.40 | Heat=+0.2518 | Edge=0.2518 | LONG | Balance=$985.03 | Signals: ema=+0.20 rsi=+0.08 orderbook=+0.01 volume=-0.44 volatility=+0.50 funding=+0.76
+09:16:38 | WARNING  | Day-start balance is zero, cannot evaluate drawdown
+09:16:38 | DEBUG    | Leverage: 7x (edge=0.252)
+09:16:38 | DEBUG    | Size: 0.0961 BTC | risk=$2.96 | stop_dist=$30.75
+09:16:38 | INFO     | [TEST] ▶ OPEN BUY | entry=$71,774.75 | size=0.0961 BTC | lev=7x | SL=$71,744.00 TP=$71,820.90 | heat=+0.2518 edge=0.2518 | balance=$985.03
+09:16:38 | DEBUG    | [TEST] Signals at entry: ema_momentum=+0.195 | rsi_reversion=+0.079 | orderbook_imbalance=+0.006 | volume_delta=-0.444 | volatility_regime=+0.500 | funding_rate=+0.756
+09:16:38 | DEBUG    | [Wolf] Trade opened: trade-20260408091638-okx
+09:16:49 | DEBUG    | Heat=0.301 | Edge=0.301 | Dir=LONG | ema_momentum=0.20 rsi_reversion=0.08 orderbook_imbalance=1.00 volume_delta=-0.44 volatility_regime=0.50 funding_rate=0.76
+09:16:49 | INFO     | [TEST] Price=$71,768.40 | Heat=+0.3011 | Edge=0.3011 | LONG | Balance=$985.03 | Signals: ema=+0.20 rsi=+0.08 orderbook=+1.00 volume=-0.44 volatility=+0.50 funding=+0.76
+09:16:49 | DEBUG    | [TEST] HOLDING LONG | entry=$71,774.75 current=$71,768.40 | unrealised PnL: -0.06% | SL=$71,744.00 TP=$71,820.90 | edge=0.301
+09:17:00 | DEBUG    | Heat=0.352 | Edge=0.352 | Dir=LONG | ema_momentum=0.50 rsi_reversion=0.03 orderbook_imbalance=0.99 volume_delta=-0.44 volatility_regime=0.50 funding_rate=0.76
+09:17:00 | INFO     | [TEST] Price=$71,790.00 | Heat=+0.3524 | Edge=0.3524 | LONG | Balance=$985.03 | Signals: ema=+0.50 rsi=+0.03 orderbook=+0.99 volume=-0.44 volatility=+0.50 funding=+0.76
+09:17:00 | DEBUG    | [TEST] HOLDING LONG | entry=$71,774.75 current=$71,790.00 | unrealised PnL: +0.15% | SL=$71,744.00 TP=$71,820.90 | edge=0.352
+09:17:12 | DEBUG    | Heat=0.352 | Edge=0.352 | Dir=LONG | ema_momentum=0.19 rsi_reversion=0.05 orderbook_imbalance=0.99 volume_delta=-0.46 volatility_regime=0.50 funding_rate=0.76
+09:17:12 | INFO     | [TEST] Price=$71,777.60 | Heat=+0.3519 | Edge=0.3519 | LONG | Balance=$985.03 | Signals: ema=+0.19 rsi=+0.05 orderbook=+0.99 volume=-0.46 volatility=+0.50 funding=+0.76
+09:17:12 | DEBUG    | [TEST] HOLDING LONG | entry=$71,774.75 current=$71,777.60 | unrealised PnL: +0.03% | SL=$71,744.00 TP=$71,820.90 | edge=0.352
+09:17:23 | DEBUG    | Heat=0.351 | Edge=0.351 | Dir=LONG | ema_momentum=0.19 rsi_reversion=0.05 orderbook_imbalance=0.99 volume_delta=-0.46 volatility_regime=0.50 funding_rate=0.76
+09:17:23 | INFO     | [TEST] Price=$71,777.60 | Heat=+0.3514 | Edge=0.3514 | LONG | Balance=$985.03 | Signals: ema=+0.19 rsi=+0.05 orderbook=+0.99 volume=-0.46 volatility=+0.50 funding=+0.76
+09:17:23 | DEBUG    | [TEST] HOLDING LONG | entry=$71,774.75 current=$71,777.60 | unrealised PnL: +0.03% | SL=$71,744.00 TP=$71,820.90 | edge=0.351
+09:17:34 | DEBUG    | Heat=0.354 | Edge=0.354 | Dir=LONG | ema_momentum=0.19 rsi_reversion=0.04 orderbook_imbalance=0.99 volume_delta=-0.42 volatility_regime=0.50 funding_rate=0.74
+09:17:34 | INFO     | [TEST] Price=$71,781.90 | Heat=+0.3540 | Edge=0.3540 | LONG | Balance=$985.03 | Signals: ema=+0.19 rsi=+0.04 orderbook=+0.99 volume=-0.42 volatility=+0.50 funding=+0.74
+09:17:34 | DEBUG    | [TEST] HOLDING LONG | entry=$71,774.75 current=$71,781.90 | unrealised PnL: +0.07% | SL=$71,744.00 TP=$71,820.90 | edge=0.354
+09:17:45 | DEBUG    | Heat=0.355 | Edge=0.355 | Dir=LONG | ema_momentum=0.19 rsi_reversion=0.04 orderbook_imbalance=0.99 volume_delta=-0.42 volatility_regime=0.50 funding_rate=0.74
+09:17:45 | INFO     | [TEST] Price=$71,781.70 | Heat=+0.3551 | Edge=0.3551 | LONG | Balance=$985.03 | Signals: ema=+0.19 rsi=+0.04 orderbook=+0.99 volume=-0.42 volatility=+0.50 funding=+0.74
+09:17:45 | DEBUG    | [TEST] HOLDING LONG | entry=$71,774.75 current=$71,781.70 | unrealised PnL: +0.07% | SL=$71,744.00 TP=$71,820.90 | edge=0.355
+09:17:57 | DEBUG    | Heat=0.356 | Edge=0.356 | Dir=LONG | ema_momentum=0.19 rsi_reversion=0.04 orderbook_imbalance=0.99 volume_delta=-0.42 volatility_regime=0.50 funding_rate=0.74
+09:17:57 | INFO     | [TEST] Price=$71,782.10 | Heat=+0.3560 | Edge=0.3560 | LONG | Balance=$985.03 | Signals: ema=+0.19 rsi=+0.04 orderbook=+0.99 volume=-0.42 volatility=+0.50 funding=+0.74
+09:17:57 | DEBUG    | [TEST] HOLDING LONG | entry=$71,774.75 current=$71,782.10 | unrealised PnL: +0.07% | SL=$71,744.00 TP=$71,820.90 | edge=0.356
+09:18:08 | DEBUG    | Heat=0.364 | Edge=0.364 | Dir=LONG | ema_momentum=0.19 rsi_reversion=0.04 orderbook_imbalance=0.99 volume_delta=-0.33 volatility_regime=0.50 funding_rate=0.74
+09:18:08 | INFO     | [TEST] Price=$71,779.40 | Heat=+0.3642 | Edge=0.3642 | LONG | Balance=$985.03 | Signals: ema=+0.19 rsi=+0.04 orderbook=+0.99 volume=-0.33 volatility=+0.50 funding=+0.74
+09:18:08 | DEBUG    | [TEST] HOLDING LONG | entry=$71,774.75 current=$71,779.40 | unrealised PnL: +0.05% | SL=$71,744.00 TP=$71,820.90 | edge=0.364
+09:18:19 | DEBUG    | Heat=0.356 | Edge=0.356 | Dir=LONG | ema_momentum=0.19 rsi_reversion=0.05 orderbook_imbalance=0.93 volume_delta=-0.39 volatility_regime=0.50 funding_rate=0.74
+09:18:19 | INFO     | [TEST] Price=$71,779.40 | Heat=+0.3557 | Edge=0.3557 | LONG | Balance=$985.03 | Signals: ema=+0.19 rsi=+0.05 orderbook=+0.93 volume=-0.39 volatility=+0.50 funding=+0.74
+09:18:19 | DEBUG    | [TEST] HOLDING LONG | entry=$71,774.75 current=$71,779.40 | unrealised PnL: +0.05% | SL=$71,744.00 TP=$71,820.90 | edge=0.356
+09:18:30 | DEBUG    | Heat=0.123 | Edge=0.123 | Dir=FLAT | ema_momentum=0.19 rsi_reversion=0.01 orderbook_imbalance=-0.95 volume_delta=-0.39 volatility_regime=0.50 funding_rate=0.72
+09:18:30 | INFO     | [TEST] Price=$71,800.00 | Heat=+0.1235 | Edge=0.1235 | FLAT | Balance=$985.03 | Signals: ema=+0.19 rsi=+0.01 orderbook=-0.95 volume=-0.39 volatility=+0.50 funding=+0.72
+09:18:30 | DEBUG    | [TEST] HOLDING LONG | entry=$71,774.75 current=$71,800.00 | unrealised PnL: +0.25% | SL=$71,744.00 TP=$71,820.90 | edge=0.123
+09:18:41 | DEBUG    | Heat=0.144 | Edge=0.144 | Dir=FLAT | ema_momentum=0.19 rsi_reversion=0.01 orderbook_imbalance=0.32 volume_delta=-0.43 volatility_regime=0.50 funding_rate=0.72
+09:18:41 | INFO     | [TEST] Price=$71,800.00 | Heat=+0.1441 | Edge=0.1441 | FLAT | Balance=$985.03 | Signals: ema=+0.19 rsi=+0.01 orderbook=+0.32 volume=-0.43 volatility=+0.50 funding=+0.72
+09:18:41 | DEBUG    | [TEST] HOLDING LONG | entry=$71,774.75 current=$71,800.00 | unrealised PnL: +0.25% | SL=$71,744.00 TP=$71,820.90 | edge=0.144
+09:18:52 | DEBUG    | Heat=0.155 | Edge=0.155 | Dir=LONG | ema_momentum=0.19 rsi_reversion=0.01 orderbook_imbalance=0.32 volume_delta=-0.43 volatility_regime=0.50 funding_rate=0.72
+09:18:52 | INFO     | [TEST] Price=$71,800.00 | Heat=+0.1555 | Edge=0.1555 | LONG | Balance=$985.03 | Signals: ema=+0.19 rsi=+0.01 orderbook=+0.32 volume=-0.43 volatility=+0.50 funding=+0.72
+09:18:52 | DEBUG    | [TEST] HOLDING LONG | entry=$71,774.75 current=$71,800.00 | unrealised PnL: +0.25% | SL=$71,744.00 TP=$71,820.90 | edge=0.155
+09:19:03 | DEBUG    | Heat=0.177 | Edge=0.177 | Dir=LONG | ema_momentum=0.19 rsi_reversion=0.01 orderbook_imbalance=0.32 volume_delta=-0.26 volatility_regime=0.50 funding_rate=0.72
+09:19:03 | INFO     | [TEST] Price=$71,800.00 | Heat=+0.1774 | Edge=0.1774 | LONG | Balance=$985.03 | Signals: ema=+0.19 rsi=+0.01 orderbook=+0.32 volume=-0.26 volatility=+0.50 funding=+0.72
+09:19:03 | DEBUG    | [TEST] HOLDING LONG | entry=$71,774.75 current=$71,800.00 | unrealised PnL: +0.25% | SL=$71,744.00 TP=$71,820.90 | edge=0.177
+09:19:14 | DEBUG    | Heat=0.208 | Edge=0.208 | Dir=LONG | ema_momentum=0.19 rsi_reversion=0.01 orderbook_imbalance=0.48 volume_delta=-0.26 volatility_regime=0.50 funding_rate=0.72
+09:19:14 | INFO     | [TEST] Price=$71,800.00 | Heat=+0.2080 | Edge=0.2080 | LONG | Balance=$985.03 | Signals: ema=+0.19 rsi=+0.01 orderbook=+0.48 volume=-0.26 volatility=+0.50 funding=+0.72
+09:19:14 | DEBUG    | [TEST] HOLDING LONG | entry=$71,774.75 current=$71,800.00 | unrealised PnL: +0.25% | SL=$71,744.00 TP=$71,820.90 | edge=0.208
+09:19:26 | DEBUG    | Heat=0.224 | Edge=0.224 | Dir=LONG | ema_momentum=0.19 rsi_reversion=0.01 orderbook_imbalance=0.48 volume_delta=-0.26 volatility_regime=0.50 funding_rate=0.70
+09:19:26 | INFO     | [TEST] Price=$71,800.00 | Heat=+0.2237 | Edge=0.2237 | LONG | Balance=$985.03 | Signals: ema=+0.19 rsi=+0.01 orderbook=+0.48 volume=-0.26 volatility=+0.50 funding=+0.70
+09:19:26 | DEBUG    | [TEST] HOLDING LONG | entry=$71,774.75 current=$71,800.00 | unrealised PnL: +0.25% | SL=$71,744.00 TP=$71,820.90 | edge=0.224
+09:19:37 | DEBUG    | Heat=0.232 | Edge=0.232 | Dir=LONG | ema_momentum=0.19 rsi_reversion=0.01 orderbook_imbalance=0.48 volume_delta=-0.26 volatility_regime=0.50 funding_rate=0.70
+09:19:37 | INFO     | [TEST] Price=$71,800.00 | Heat=+0.2324 | Edge=0.2324 | LONG | Balance=$985.03 | Signals: ema=+0.19 rsi=+0.01 orderbook=+0.48 volume=-0.26 volatility=+0.50 funding=+0.70
+09:19:37 | DEBUG    | [TEST] HOLDING LONG | entry=$71,774.75 current=$71,800.00 | unrealised PnL: +0.25% | SL=$71,744.00 TP=$71,820.90 | edge=0.232
+09:19:48 | DEBUG    | Heat=0.237 | Edge=0.237 | Dir=LONG | ema_momentum=0.19 rsi_reversion=0.01 orderbook_imbalance=0.49 volume_delta=-0.26 volatility_regime=0.50 funding_rate=0.70
+09:19:48 | INFO     | [TEST] Price=$71,800.00 | Heat=+0.2374 | Edge=0.2374 | LONG | Balance=$985.03 | Signals: ema=+0.19 rsi=+0.01 orderbook=+0.49 volume=-0.26 volatility=+0.50 funding=+0.70
+09:19:48 | DEBUG    | [TEST] HOLDING LONG | entry=$71,774.75 current=$71,800.00 | unrealised PnL: +0.25% | SL=$71,744.00 TP=$71,820.90 | edge=0.237
+09:19:59 | DEBUG    | Heat=0.241 | Edge=0.241 | Dir=LONG | ema_momentum=0.19 rsi_reversion=0.01 orderbook_imbalance=0.49 volume_delta=-0.26 volatility_regime=0.50 funding_rate=0.70
+09:19:59 | INFO     | [TEST] Price=$71,800.00 | Heat=+0.2412 | Edge=0.2412 | LONG | Balance=$985.03 | Signals: ema=+0.19 rsi=+0.01 orderbook=+0.49 volume=-0.26 volatility=+0.50 funding=+0.70
+09:19:59 | DEBUG    | [TEST] HOLDING LONG | entry=$71,774.75 current=$71,800.00 | unrealised PnL: +0.25% | SL=$71,744.00 TP=$71,820.90 | edge=0.241
+09:20:10 | DEBUG    | Heat=0.102 | Edge=0.102 | Dir=FLAT | ema_momentum=0.19 rsi_reversion=0.01 orderbook_imbalance=-0.56 volume_delta=-0.35 volatility_regime=0.30 funding_rate=0.70
+09:20:10 | INFO     | [TEST] Price=$71,800.00 | Heat=+0.1024 | Edge=0.1024 | FLAT | Balance=$985.03 | Signals: ema=+0.19 rsi=+0.01 orderbook=-0.56 volume=-0.35 volatility=+0.30 funding=+0.70
+09:20:10 | DEBUG    | [TEST] HOLDING LONG | entry=$71,774.75 current=$71,800.00 | unrealised PnL: +0.25% | SL=$71,744.00 TP=$71,820.90 | edge=0.102
+09:20:21 | DEBUG    | Heat=0.200 | Edge=0.200 | Dir=LONG | ema_momentum=0.19 rsi_reversion=0.05 orderbook_imbalance=1.00 volume_delta=-0.58 volatility_regime=0.50 funding_rate=0.68
+09:20:21 | INFO     | [TEST] Price=$71,734.70 | Heat=+0.1996 | Edge=0.1996 | LONG | Balance=$985.03 | Signals: ema=+0.19 rsi=+0.05 orderbook=+1.00 volume=-0.58 volatility=+0.50 funding=+0.68
+09:20:21 | INFO     | [TEST] ✗ STOP LOSS HIT | price=$71,734.70 crossed SL=$71,744.00
+09:20:21 | INFO     | [TEST] ■ CLOSE LONG (stop_loss) | entry=$71,774.75 → exit=$71,744.00 | PnL=-0.30% (-2.95 USD) | balance=$982.07 | session: 4W/12L (25% WR) total=-1.8%
+09:20:21 | INFO     | [Wolf] Trade logged: trade-20260408091638-okx | BUY BTC/USDT:USDT | exit=stop_loss | -2.95 USD | dur=223s
+09:20:21 | INFO     | Trade #16 PnL: -2.9543 | Session PnL: -17.9254
+09:20:33 | DEBUG    | Heat=0.193 | Edge=0.193 | Dir=LONG | ema_momentum=-0.22 rsi_reversion=0.11 orderbook_imbalance=1.00 volume_delta=-0.88 volatility_regime=0.50 funding_rate=0.68
+09:20:33 | INFO     | [TEST] Price=$71,734.70 | Heat=+0.1933 | Edge=0.1933 | LONG | Balance=$982.07 | Signals: ema=-0.22 rsi=+0.11 orderbook=+1.00 volume=-0.88 volatility=+0.50 funding=+0.68
+09:20:33 | WARNING  | Day-start balance is zero, cannot evaluate drawdown
+09:20:33 | DEBUG    | Leverage: 6x (edge=0.193)
+09:20:33 | DEBUG    | Size: 0.0821 BTC | risk=$2.95 | stop_dist=$35.87
+09:20:33 | INFO     | [TEST] ▶ OPEN BUY | entry=$71,749.05 | size=0.0821 BTC | lev=6x | SL=$71,713.20 TP=$71,802.90 | heat=+0.1933 edge=0.1933 | balance=$982.07
+09:20:33 | DEBUG    | [TEST] Signals at entry: ema_momentum=-0.220 | rsi_reversion=+0.109 | orderbook_imbalance=+1.000 | volume_delta=-0.877 | volatility_regime=+0.500 | funding_rate=+0.680
+09:20:33 | DEBUG    | [Wolf] Trade opened: trade-20260408092033-okx
+09:20:44 | DEBUG    | Heat=0.188 | Edge=0.188 | Dir=LONG | ema_momentum=-0.22 rsi_reversion=0.11 orderbook_imbalance=1.00 volume_delta=-0.90 volatility_regime=0.50 funding_rate=0.68
+09:20:44 | INFO     | [TEST] Price=$71,734.70 | Heat=+0.1879 | Edge=0.1879 | LONG | Balance=$982.07 | Signals: ema=-0.22 rsi=+0.11 orderbook=+1.00 volume=-0.90 volatility=+0.50 funding=+0.68
+09:20:44 | DEBUG    | [TEST] HOLDING LONG | entry=$71,749.05 current=$71,734.70 | unrealised PnL: -0.12% | SL=$71,713.20 TP=$71,802.90 | edge=0.188
+09:20:55 | DEBUG    | Heat=0.168 | Edge=0.168 | Dir=LONG | ema_momentum=0.19 rsi_reversion=0.03 orderbook_imbalance=0.60 volume_delta=-0.91 volatility_regime=0.50 funding_rate=0.68
+09:20:55 | INFO     | [TEST] Price=$71,790.00 | Heat=+0.1682 | Edge=0.1682 | LONG | Balance=$982.07 | Signals: ema=+0.19 rsi=+0.03 orderbook=+0.60 volume=-0.91 volatility=+0.50 funding=+0.68
+09:20:55 | DEBUG    | [TEST] HOLDING LONG | entry=$71,749.05 current=$71,790.00 | unrealised PnL: +0.34% | SL=$71,713.20 TP=$71,802.90 | edge=0.168
+09:21:06 | DEBUG    | Heat=0.231 | Edge=0.231 | Dir=LONG | ema_momentum=0.19 rsi_reversion=0.02 orderbook_imbalance=0.80 volume_delta=-0.36 volatility_regime=0.50 funding_rate=0.68
+09:21:06 | INFO     | [TEST] Price=$71,794.40 | Heat=+0.2305 | Edge=0.2305 | LONG | Balance=$982.07 | Signals: ema=+0.19 rsi=+0.02 orderbook=+0.80 volume=-0.36 volatility=+0.50 funding=+0.68
+09:21:06 | DEBUG    | [TEST] HOLDING LONG | entry=$71,749.05 current=$71,794.40 | unrealised PnL: +0.38% | SL=$71,713.20 TP=$71,802.90 | edge=0.231
+09:21:17 | DEBUG    | Heat=0.058 | Edge=0.058 | Dir=FLAT | ema_momentum=0.19 rsi_reversion=0.02 orderbook_imbalance=-0.92 volume_delta=-0.36 volatility_regime=0.50 funding_rate=0.68
+09:21:17 | INFO     | [TEST] Price=$71,794.90 | Heat=+0.0583 | Edge=0.0583 | FLAT | Balance=$982.07 | Signals: ema=+0.19 rsi=+0.02 orderbook=-0.92 volume=-0.36 volatility=+0.50 funding=+0.68
+09:21:17 | INFO     | [TEST] ◀ EDGE FADE — conviction dropped (edge=0.058 < hold_min=0.08) | exit=$71,780.54 | unrealised=+0.38%
+09:21:17 | INFO     | [TEST] ■ CLOSE LONG (edge_fade) | entry=$71,749.05 → exit=$71,780.54 | PnL=+0.26% (+2.59 USD) | balance=$984.66 | session: 5W/12L (29% WR) total=-1.5%
+09:21:17 | INFO     | [Wolf] Trade logged: trade-20260408092033-okx | BUY BTC/USDT:USDT | exit=edge_fade | +2.59 USD | dur=44s
+09:21:17 | INFO     | Trade #17 PnL: +2.5865 | Session PnL: -15.3389
+09:21:28 | DEBUG    | Heat=-0.041 | Edge=0.041 | Dir=FLAT | ema_momentum=0.18 rsi_reversion=0.06 orderbook_imbalance=-0.96 volume_delta=-0.36 volatility_regime=0.50 funding_rate=0.66
+09:21:28 | INFO     | [TEST] Price=$71,769.70 | Heat=-0.0407 | Edge=0.0407 | FLAT | Balance=$984.66 | Signals: ema=+0.18 rsi=+0.06 orderbook=-0.96 volume=-0.36 volatility=+0.50 funding=+0.66
+09:21:39 | DEBUG    | Heat=-0.095 | Edge=0.095 | Dir=FLAT | ema_momentum=0.18 rsi_reversion=0.06 orderbook_imbalance=-0.96 volume_delta=-0.36 volatility_regime=0.50 funding_rate=0.66
+09:21:39 | INFO     | [TEST] Price=$71,769.70 | Heat=-0.0951 | Edge=0.0951 | FLAT | Balance=$984.66 | Signals: ema=+0.18 rsi=+0.06 orderbook=-0.96 volume=-0.36 volatility=+0.50 funding=+0.66
+09:21:51 | DEBUG    | Heat=0.074 | Edge=0.074 | Dir=FLAT | ema_momentum=-0.22 rsi_reversion=0.11 orderbook_imbalance=0.99 volume_delta=-0.38 volatility_regime=0.50 funding_rate=0.66
+09:21:51 | INFO     | [TEST] Price=$71,734.70 | Heat=+0.0739 | Edge=0.0739 | FLAT | Balance=$984.66 | Signals: ema=-0.22 rsi=+0.11 orderbook=+0.99 volume=-0.38 volatility=+0.50 funding=+0.66
+09:22:02 | DEBUG    | Heat=0.169 | Edge=0.169 | Dir=LONG | ema_momentum=-0.23 rsi_reversion=0.11 orderbook_imbalance=0.99 volume_delta=-0.35 volatility_regime=0.50 funding_rate=0.66
+09:22:02 | INFO     | [TEST] Price=$71,734.70 | Heat=+0.1694 | Edge=0.1694 | LONG | Balance=$984.66 | Signals: ema=-0.23 rsi=+0.11 orderbook=+0.99 volume=-0.35 volatility=+0.50 funding=+0.66
+09:22:02 | WARNING  | Day-start balance is zero, cannot evaluate drawdown
+09:22:02 | DEBUG    | Leverage: 6x (edge=0.169)
+09:22:02 | DEBUG    | Size: 0.0824 BTC | risk=$2.95 | stop_dist=$35.87
+09:22:02 | INFO     | [TEST] ▶ OPEN BUY | entry=$71,749.05 | size=0.0824 BTC | lev=6x | SL=$71,713.20 TP=$71,802.90 | heat=+0.1694 edge=0.1694 | balance=$984.66
+09:22:02 | DEBUG    | [TEST] Signals at entry: ema_momentum=-0.230 | rsi_reversion=+0.113 | orderbook_imbalance=+0.994 | volume_delta=-0.349 | volatility_regime=+0.500 | funding_rate=+0.663
+09:22:02 | DEBUG    | [Wolf] Trade opened: trade-20260408092202-okx
+09:22:13 | DEBUG    | Heat=0.222 | Edge=0.222 | Dir=LONG | ema_momentum=-0.23 rsi_reversion=0.11 orderbook_imbalance=0.99 volume_delta=-0.35 volatility_regime=0.50 funding_rate=0.66
+09:22:13 | INFO     | [TEST] Price=$71,734.70 | Heat=+0.2219 | Edge=0.2219 | LONG | Balance=$984.66 | Signals: ema=-0.23 rsi=+0.11 orderbook=+0.99 volume=-0.35 volatility=+0.50 funding=+0.66
+09:22:13 | DEBUG    | [TEST] HOLDING LONG | entry=$71,749.05 current=$71,734.70 | unrealised PnL: -0.12% | SL=$71,713.20 TP=$71,802.90 | edge=0.222
+09:22:24 | DEBUG    | Heat=0.283 | Edge=0.283 | Dir=LONG | ema_momentum=0.18 rsi_reversion=0.05 orderbook_imbalance=0.99 volume_delta=-0.35 volatility_regime=0.50 funding_rate=0.66
+09:22:24 | INFO     | [TEST] Price=$71,769.80 | Heat=+0.2833 | Edge=0.2833 | LONG | Balance=$984.66 | Signals: ema=+0.18 rsi=+0.05 orderbook=+0.99 volume=-0.35 volatility=+0.50 funding=+0.66
+09:22:24 | DEBUG    | [TEST] HOLDING LONG | entry=$71,749.05 current=$71,769.80 | unrealised PnL: +0.17% | SL=$71,713.20 TP=$71,802.90 | edge=0.283
+09:22:35 | DEBUG    | Heat=0.316 | Edge=0.316 | Dir=LONG | ema_momentum=0.18 rsi_reversion=0.05 orderbook_imbalance=0.99 volume_delta=-0.35 volatility_regime=0.50 funding_rate=0.65
+09:22:35 | INFO     | [TEST] Price=$71,770.20 | Heat=+0.3157 | Edge=0.3157 | LONG | Balance=$984.66 | Signals: ema=+0.18 rsi=+0.05 orderbook=+0.99 volume=-0.35 volatility=+0.50 funding=+0.65
+09:22:35 | DEBUG    | [TEST] HOLDING LONG | entry=$71,749.05 current=$71,770.20 | unrealised PnL: +0.18% | SL=$71,713.20 TP=$71,802.90 | edge=0.316
+09:22:46 | DEBUG    | Heat=0.122 | Edge=0.122 | Dir=FLAT | ema_momentum=0.18 rsi_reversion=0.03 orderbook_imbalance=-0.75 volume_delta=-0.36 volatility_regime=0.50 funding_rate=0.65
+09:22:46 | INFO     | [TEST] Price=$71,780.00 | Heat=+0.1224 | Edge=0.1224 | FLAT | Balance=$984.66 | Signals: ema=+0.18 rsi=+0.03 orderbook=-0.75 volume=-0.36 volatility=+0.50 funding=+0.65
+09:22:46 | DEBUG    | [TEST] HOLDING LONG | entry=$71,749.05 current=$71,780.00 | unrealised PnL: +0.26% | SL=$71,713.20 TP=$71,802.90 | edge=0.122
+09:22:58 | DEBUG    | Heat=0.016 | Edge=0.016 | Dir=FLAT | ema_momentum=0.18 rsi_reversion=0.03 orderbook_imbalance=-0.75 volume_delta=-0.36 volatility_regime=0.50 funding_rate=0.65
+09:22:58 | INFO     | [TEST] Price=$71,780.00 | Heat=+0.0164 | Edge=0.0164 | FLAT | Balance=$984.66 | Signals: ema=+0.18 rsi=+0.03 orderbook=-0.75 volume=-0.36 volatility=+0.50 funding=+0.65
+09:22:58 | INFO     | [TEST] ◀ EDGE FADE — conviction dropped (edge=0.016 < hold_min=0.08) | exit=$71,765.64 | unrealised=+0.26%
+09:22:58 | INFO     | [TEST] ■ CLOSE LONG (edge_fade) | entry=$71,749.05 → exit=$71,765.64 | PnL=+0.14% (+1.37 USD) | balance=$986.03 | session: 6W/12L (33% WR) total=-1.4%
+09:22:58 | INFO     | [Wolf] Trade logged: trade-20260408092202-okx | BUY BTC/USDT:USDT | exit=edge_fade | +1.37 USD | dur=55s
+09:22:58 | INFO     | Trade #18 PnL: +1.3666 | Session PnL: -13.9723
+09:23:09 | DEBUG    | Heat=-0.051 | Edge=0.051 | Dir=FLAT | ema_momentum=0.17 rsi_reversion=0.04 orderbook_imbalance=-0.96 volume_delta=-0.18 volatility_regime=0.50 funding_rate=0.65
+09:23:09 | INFO     | [TEST] Price=$71,770.20 | Heat=-0.0512 | Edge=0.0512 | FLAT | Balance=$986.03 | Signals: ema=+0.17 rsi=+0.04 orderbook=-0.96 volume=-0.18 volatility=+0.50 funding=+0.65

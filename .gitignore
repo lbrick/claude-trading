@@ -1,0 +1,21 @@
+# Dev environment
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Dev logs
+logs/
+
+# Bot runtime secrets and live data (deploy/)
+deploy/config.yaml
+deploy/.wolf/tradelog.json
+deploy/.wolf/memory.md
+deploy/.wolf/buglog.json
+deploy/.wolf/token-ledger.json
+deploy/.wolf/hooks/_session.json
+
+# deploy/.wolf/cerebrum.md, anatomy.md, identity.md, config.json, OPENWOLF.md ARE committed
+# deploy/.wolf/hooks/*.js ARE committed (same hooks as dev)
+# deploy/config.yaml.example, start.sh, docker-compose.yml, CLAUDE.md ARE committed

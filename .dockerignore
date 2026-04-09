@@ -1,0 +1,10 @@
+.venv/
+.git/
+.wolf/
+deploy/
+logs/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/

@@ -1,0 +1,20 @@
+services:
+  bot:
+    build: ..
+    restart: unless-stopped
+    volumes:
+      # Bot's own OpenWolf memory — persists trade history across container restarts
+      - ./.wolf:/app/.wolf
+      # Config with real API keys — mounted read-only, never baked into image
+      - ./config.yaml:/app/config.yaml:ro
+    environment:
+      # Tells WolfTradeLogger where to write trade memory inside the container
+      - WOLF_DIR=/app/.wolf
+      # Claude AI analyst — set this to enable real-time regime analysis
+      # Leave blank to run without AI signal (bot still works, claude_analyst returns 0)
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "5"

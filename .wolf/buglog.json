@@ -1,0 +1,294 @@
+{
+  "version": 1,
+  "bugs": [
+    {
+      "id": "bug-001",
+      "timestamp": "2026-04-08T04:14:38.418Z",
+      "error_message": "Significant refactor of ",
+      "file": "bot/wolf/trade_logger.py",
+      "root_cause": "2 lines replaced/restructured",
+      "fix": "Rewrote 12→15 lines (2 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "py"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-04-08T04:14:38.418Z"
+    },
+    {
+      "id": "bug-002",
+      "timestamp": "2026-04-08T06:15:57.594340+00:00",
+      "error_message": "ValueError: too many values to unpack (expected 2) in orderbook_imbalance.py",
+      "file": "bot/strategies/orderbook_imbalance.py",
+      "root_cause": "OKX orderbook levels return [price, size, num_orders] (3 values). Tuple unpacking assumed exactly 2.",
+      "fix": "Changed \"for price, size in snap.bids/asks\" to \"for level in ...: price, size = level[0], level[1]\"",
+      "tags": [
+        "ccxt",
+        "orderbook",
+        "okx",
+        "unpack"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-04-08T06:15:57.594360+00:00"
+    },
+    {
+      "id": "bug-003",
+      "timestamp": "2026-04-08T06:59:09.163Z",
+      "error_message": "Significant refactor of ",
+      "file": "main.py",
+      "root_cause": "5 lines replaced/restructured",
+      "fix": "Rewrote 11→15 lines (5 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "py"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-04-08T06:59:09.163Z"
+    },
+    {
+      "id": "bug-004",
+      "timestamp": "2026-04-08T08:52:24.997Z",
+      "error_message": "Significant refactor of ",
+      "file": "bot/engine/executor.py",
+      "root_cause": "3 lines replaced/restructured",
+      "fix": "Rewrote 21→34 lines (3 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "py"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-04-08T08:52:24.997Z"
+    },
+    {
+      "id": "bug-005",
+      "timestamp": "2026-04-08T10:45:41.782Z",
+      "error_message": "Significant refactor of ",
+      "file": "deploy/.wolf/cerebrum.md",
+      "root_cause": "2 lines replaced/restructured",
+      "fix": "Rewrote 4→7 lines (2 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "md"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-04-08T10:45:41.782Z"
+    },
+    {
+      "id": "bug-006",
+      "timestamp": "2026-04-08T10:54:48.340Z",
+      "error_message": "Function not marked async",
+      "file": "main.py",
+      "root_cause": "Function uses await but wasn't declared async",
+      "fix": "Added async modifier",
+      "tags": [
+        "auto-detected",
+        "async-fix",
+        "py"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-04-08T10:54:48.340Z"
+    },
+    {
+      "id": "bug-007",
+      "timestamp": "2026-04-08T19:45:17.036Z",
+      "error_message": "Significant refactor of ",
+      "file": "bot/data/feed.py",
+      "root_cause": "4 lines replaced/restructured",
+      "fix": "Rewrote 7→7 lines (4 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "py"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-04-08T19:45:17.036Z"
+    },
+    {
+      "id": "bug-008",
+      "timestamp": "2026-04-08T19:45:43.288Z",
+      "error_message": "Wrong reference: candles_1m should be candles_primary",
+      "file": "bot/strategies/rsi_reversion.py",
+      "root_cause": "Used \"candles_1m\" instead of \"candles_primary\"",
+      "fix": "Changed candles_1m → candles_primary",
+      "tags": [
+        "auto-detected",
+        "wrong-reference",
+        "py"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-04-08T19:45:43.288Z"
+    },
+    {
+      "id": "bug-009",
+      "timestamp": "2026-04-08T19:45:47.320Z",
+      "error_message": "Wrong reference: candles_1m should be candles_primary",
+      "file": "bot/strategies/volume_delta.py",
+      "root_cause": "Used \"candles_1m\" instead of \"candles_primary\"",
+      "fix": "Changed candles_1m → candles_primary",
+      "tags": [
+        "auto-detected",
+        "wrong-reference",
+        "py"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-04-08T19:45:47.320Z"
+    },
+    {
+      "id": "bug-010",
+      "timestamp": "2026-04-08T19:45:51.785Z",
+      "error_message": "Wrong reference: candles_1m should be candles_primary",
+      "file": "bot/strategies/volatility_regime.py",
+      "root_cause": "Used \"candles_1m\" instead of \"candles_primary\"",
+      "fix": "Changed candles_1m → candles_primary",
+      "tags": [
+        "auto-detected",
+        "wrong-reference",
+        "py"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-04-08T19:45:51.785Z"
+    },
+    {
+      "id": "bug-011",
+      "timestamp": "2026-04-08T19:45:56.270Z",
+      "error_message": "Wrong reference: candles_5m should be candles_context",
+      "file": "bot/strategies/claude_analyst.py",
+      "root_cause": "Used \"candles_5m\" instead of \"candles_context\"",
+      "fix": "Changed candles_5m → candles_context",
+      "tags": [
+        "auto-detected",
+        "wrong-reference",
+        "py"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-04-08T19:45:56.270Z"
+    },
+    {
+      "id": "bug-012",
+      "timestamp": "2026-04-08T19:46:36.373Z",
+      "error_message": "Significant refactor of ",
+      "file": "bot/engine/executor.py",
+      "root_cause": "3 lines replaced/restructured",
+      "fix": "Rewrote 9→17 lines (3 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "py"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-04-08T19:46:36.373Z"
+    },
+    {
+      "id": "bug-013",
+      "timestamp": "2026-04-08T19:47:29.861Z",
+      "error_message": "Significant refactor of ",
+      "file": "deploy/config.yaml",
+      "root_cause": "17 lines replaced/restructured",
+      "fix": "Rewrote 55→68 lines (17 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "yaml"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-04-08T19:47:29.861Z"
+    },
+    {
+      "id": "bug-014",
+      "timestamp": "2026-04-08T20:24:05.305Z",
+      "error_message": "Significant refactor of ",
+      "file": "deploy/.wolf/test-runs/findings.md",
+      "root_cause": "14 lines replaced/restructured",
+      "fix": "Rewrote 18→33 lines (14 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "md"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-04-08T20:24:05.305Z"
+    },
+    {
+      "id": "bug-015",
+      "timestamp": "2026-04-09T02:37:28.969Z",
+      "error_message": "Significant refactor of ",
+      "file": "bot/engine/executor.py",
+      "root_cause": "4 lines replaced/restructured",
+      "fix": "Rewrote 14→20 lines (4 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "py"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-04-09T02:37:28.969Z"
+    },
+    {
+      "id": "bug-016",
+      "timestamp": "2026-04-09T02:38:55.869Z",
+      "error_message": "Significant refactor of ",
+      "file": "deploy/config.yaml",
+      "root_cause": "3 lines replaced/restructured",
+      "fix": "Rewrote 3→5 lines (3 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "yaml"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-04-09T02:38:55.869Z"
+    },
+    {
+      "id": "bug-017",
+      "timestamp": "2026-04-09T07:03:45.913Z",
+      "error_message": "Significant refactor of ",
+      "file": "bot/strategies/volatility_regime.py",
+      "root_cause": "4 lines replaced/restructured",
+      "fix": "Rewrote 11→13 lines (4 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "py"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-04-09T07:03:45.913Z"
+    },
+    {
+      "id": "bug-018",
+      "timestamp": "2026-04-09T07:04:20.119Z",
+      "error_message": "Significant refactor of ",
+      "file": "deploy/config.yaml",
+      "root_cause": "3 lines replaced/restructured",
+      "fix": "Rewrote 7→7 lines (3 removed)",
+      "tags": [
+        "auto-detected",
+        "refactor",
+        "yaml"
+      ],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-04-09T07:04:20.119Z"
+    }
+  ]
+}

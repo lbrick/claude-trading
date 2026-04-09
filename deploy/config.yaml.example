@@ -1,0 +1,47 @@
+# Trading Bot Configuration — copy to config.yaml and fill in API keys
+# Set mode to: "bitmex", "okx", or "both"
+mode: "okx"
+
+# Set to true to use testnet/sandbox (STRONGLY recommended first)
+testnet: true
+
+exchanges:
+  bitmex:
+    api_key: ""
+    api_secret: ""
+  okx:
+    api_key: ""
+    api_secret: ""
+    passphrase: ""
+
+market:
+  symbol: "BTC/USDT:USDT"
+  bitmex_symbol: "XBTUSD"
+  timeframes:
+    primary: "1m"
+    context: "5m"
+  candle_limit: 100
+
+risk:
+  daily_drawdown_limit: 0.10
+  max_loss_per_trade: 0.015
+  take_profit_multiplier: 1.5
+
+leverage:
+  min: 2
+  max: 20
+
+heat_index:
+  decay_alpha: 0.70
+  min_edge_to_trade: 0.25
+  signal_weights:
+    ema_momentum: 1.5
+    rsi_reversion: 1.0
+    orderbook_imbalance: 2.0
+    volume_delta: 1.5
+    volatility_regime: 0.5
+    funding_rate: 1.0
+
+loop:
+  interval_seconds: 15
+  orderbook_depth: 25
