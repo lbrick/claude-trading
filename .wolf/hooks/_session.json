@@ -1,23 +1,12 @@
 {
-  "session_id": "session-2026-04-09-2151",
-  "started": "2026-04-09T09:51:59.997Z",
-  "files_read": {
-    "/home/kanderson/scm/kahu/claude-trading/bot/engine/heat_index.py": {
-      "count": 1,
-      "tokens": 1000,
-      "first_read": "2026-04-09T09:53:30.644Z"
-    },
-    "/home/kanderson/scm/kahu/claude-trading/bot/strategies/rsi_reversion.py": {
-      "count": 1,
-      "tokens": 609,
-      "first_read": "2026-04-09T09:53:48.474Z"
-    }
-  },
+  "session_id": "session-2026-04-10-1734",
+  "started": "2026-04-10T05:34:05.411Z",
+  "files_read": {},
   "files_written": [],
   "edit_counts": {},
-  "anatomy_hits": 2,
+  "anatomy_hits": 0,
   "anatomy_misses": 0,
   "repeated_reads_warned": 0,
   "cerebrum_warnings": 0,
-  "stop_count": 0
+  "stop_count": 4
 }

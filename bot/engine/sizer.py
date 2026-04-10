@@ -25,6 +25,8 @@ class PositionSizer:
         self.lev_min = lev_cfg["min"]
         self.lev_max = lev_cfg["max"]
         self.max_loss_pct = config["risk"]["max_loss_per_trade"]
+        # BTC-margined (inverse perp): balance is in BTC, must convert risk to USD via price
+        self.margin_currency = config.get("margin_currency", "USDT")
 
     def leverage(self, heat: HeatReading) -> int:
         """Return integer leverage based on edge strength."""
@@ -50,14 +52,20 @@ class PositionSizer:
         if balance <= 0 or last_price <= 0:
             return 0.0
 
-        risk_amount = balance * self.max_loss_pct
-        # Stop distance as fraction of price, adjusted for leverage
+        # For BTC-margined: balance is in BTC — convert to USD for sizing math
+        # For USDT-margined: balance is already in USD
+        if self.margin_currency == "BTC":
+            risk_amount_usd = balance * self.max_loss_pct * last_price
+        else:
+            risk_amount_usd = balance * self.max_loss_pct
+
+        # Stop distance in USD, adjusted for leverage
         stop_distance = last_price * (self.max_loss_pct / leverage)
 
         if stop_distance <= 0:
             return 0.0
 
-        # Size in base currency (BTC equivalent)
-        size = risk_amount / stop_distance
-        logger.debug(f"Size: {size:.4f} BTC | risk=${risk_amount:.2f} | stop_dist=${stop_distance:.2f}")
+        # Size in BTC
+        size = risk_amount_usd / stop_distance
+        logger.debug(f"Size: {size:.4f} BTC | risk_usd=${risk_amount_usd:.2f} | stop_dist=${stop_distance:.2f}")
         return round(size, 4)

@@ -230,3 +230,98 @@ With new weights (active total = 6.3):
 - Active weight: ~3.0 (just EMA + RSI)
 - Raw signal: +0.40 → heat accumulates rapidly → fires LONG within a few cycles ✓
 - Best case (OB+vol confirming): raw=+0.40 → fires comfortably ✓
+
+---
+
+## v9 — BTC-Margined, EMA Streak Fix + Min Edge 0.18
+
+**Started:** 2026-04-10 10:50 | **Ended:** 12:33 | **Duration:** 1h43m
+**Symbol:** BTC/USD:BTC (BTC-margined inverse perp) | **Balance:** 0.2 BTC starting
+
+**Results:** 4 trades, **0W/4L**, balance 0.2000 → 0.1963 BTC (−1.8%)
+
+| # | Dir | EMA at Entry | Exit | PnL |
+|---|-----|-------------|------|-----|
+| 1 | LONG | +0.508 | edge_fade | -0.41% |
+| 2 | SHORT | -0.288 | edge_fade | -0.31% |
+| 3 | SHORT | -0.290 | edge_fade | -0.29% |
+| 4 | SHORT | -0.259 | edge_fade | -0.85% |
+
+**Key findings:**
+- BTC-margined switch: working correctly. 0.2 BTC balance × 4x = 0.8 BTC position size. Fees denominated in BTC.
+- EMA streak double-lock fix: working — first trade fired at cycle 4 as expected.
+- Trade 1 (LONG, EMA=+0.508): entered correctly on strong EMA, lost because market turned choppy immediately after.
+- Trades 2-4: **Root cause — entered on weak EMA (-0.26 to -0.29) when OB/volume crossed heat threshold**. Trade 3 had RSI=+0.379 screaming oversold bounce but bot entered SHORT anyway.
+- Chop cooldown triggered correctly at 3 and 4 consecutive losses.
+
+**Fix (v10):** Added `min_ema_strength_to_trade: 0.30` gate — EMA must be |≥ 0.30| in trade direction. Would have blocked trades 2-4 (saving -1.45%), allowing only trade 1 (EMA=+0.508).
+
+---
+
+## v10 — EMA Strength Gate
+
+**Started:** 2026-04-10 12:33 | **Running**
+**New gate:** `min_ema_strength_to_trade: 0.30` — blocks entries when heat is OB/volume-driven with weak EMA
+
+---
+
+## v10 — EMA Strength Gate
+
+**Started:** 2026-04-10 12:33 | **Ended:** 20:04 | **Duration:** 7h31m
+**Symbol:** BTC/USD:BTC | **Balance:** 0.2 BTC → 0.1907 BTC (−4.6%)
+
+**Results:** 22 trades, **5W/17L (23% WR)** — below 40% break-even at 1.5x R:R
+
+**Win breakdown:**
+- 3x SHORT take_profit during clear downtrend 13:38-14:27 (BTC $71k→$70.5k)
+- 2x LONG take_profit during recovery 15:33, 15:46
+
+**Loss pattern — RSI overbought on LONG entries:**
+| Entry Time | EMA | RSI | Outcome |
+|-----------|-----|-----|---------|
+| 16:06 | +1.00 | **-0.473** | SL tiny (BE trail) |
+| 16:19 | +1.00 | **-0.183** | SL full -1.15% |
+| 16:26 | +0.939 | **-0.427** | SL full -1.15% |
+| 17:04 | +0.719 | **-0.143** | SL full -1.08% |
+| 17:32 | +0.771 | -0.086 | SL full -1.15% |
+| 17:55 | +0.688 | -0.081 | SL full -1.08% |
+
+EMA gate (≥0.30) working but RSI opposing direction = exhaustion trap. BTC was overbought after running from $70.5k to $72.3k; LONGs kept failing on reversion pressure.
+
+**Note:** Break-even trail working well — 8 of 17 losses were only -0.08% to -0.10% (scratch trades).
+
+**Fix (v11):** `max_opposing_rsi: 0.15` — blocks entry when RSI opposes direction by >0.15. Specifically: LONG blocked when rsi_score < -0.15 (overbought), SHORT blocked when rsi_score > +0.15 (oversold). Would have blocked 4+ of the full SL losses above.
+
+---
+
+## v11 — RSI Opposition Gate
+
+**Started:** 2026-04-10 20:04 | **Running**
+**Gates active:** min_ema_strength=0.30, max_opposing_rsi=0.15
+**Startup signal:** ema=+0.57, rsi=-0.34 → RSI gate blocking LONG entry (correct — overbought)
+
+## v12 (started 22:18, 2026-04-09)
+**Changes:** Post-TP heat reset gate, BE buffer tuning, RiskManager fix
+- Post-TP heat reset: after TP exit, block same-direction re-entry until heat goes FLAT. Targets T4 pattern: entered 122s after T3 TP at local high, full SL in 61s.
+- BE trail: trigger 0.5→0.65, buffer 0.0005→0.0015. Net on BE hit: was -0.08%, now +0.32% at 4x leverage. Math: 0.0015×4×100 - 0.28% fees = +0.32%.
+- RiskManager: was calling exchange.fetch_balance() in test mode (returns 0 from testnet) → drawdown gate never fired. Fixed: seeds day_start_balance from test_starting_balance.
+- v11 session ended 3W/3L (50% WR), +1.8%, balance 0.2036 BTC. Single full SL (T4) was the target bug for v12.
+- Startup: BTC at $72,956 (up $676 from v11 last price). RSI=-0.54 deeply overbought → RSI gate will block LONG entries until RSI normalises.
+
+## v13 (started 00:55, 2026-04-10)
+**Changes:** Post-TP gate reworked to time-based 240s cooldown
+- v12 post-TP gate required heat to return to FLAT before same-direction re-entry.
+  In strong trends (downtrend session, EMA=-0.77-0.80), heat never went FLAT after SHORT TP.
+  Bot locked out of 15+ consecutive SHORT cycles while BTC fell from $71,689 to $71,651.
+- Fix: time-based 240s (4 cycles) cooldown from TP timestamp. Always releases; avoids indefinite lockout.
+  Still protects against T4-pattern reversals which hit within 60s.
+- v12 session ended 1W/2L (33%), balance 0.1987 BTC (-0.6%). Degraded vs v11 due to LONG entries into downtrend at session open + post-TP lockout preventing SHORT continuation.
+- BTC at $71,904 on v13 start. EMA still bearish. Heat near FLAT while bounce plays out.
+
+## v14 (started 03:46, 2026-04-10)
+**Changes:** Volume alignment gate (max_opposing_volume: 0.25)
+- v13 T3/T4 root cause: EMA +0.13–+0.54 (lagging, slow to reflect drop) while volume_delta was -0.33 to -0.58 (sustained selling). Trend gate passed because 15m EMA21 too slow. Bot entered 3 LONG in 02:30–02:49 during a $320 downtrend. All lost via edge_fade, chop cooldown fired.
+- Fix: block LONG when volume_delta < -0.25, block SHORT when > +0.25. Volume delta measures actual buy/sell pressure on recent candles — more responsive than EMA or context trend gate to sudden momentum shifts.
+- Threshold 0.25: blocks T3 (vol~-0.33) and T4 (vol~-0.50), allows T1 (vol=+0.25) and T2 (vol=+0.25).
+- v13 session: 1W/3L (25%), -1.1%, balance 0.1979 BTC. Degraded due to 3 consecutive LONG entries into downtrend.
+- v14 start: BTC $71,893, EMA=-0.58 (bearish), vol=-0.20 (near boundary). Heat building SHORT.

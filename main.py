@@ -113,7 +113,7 @@ def run_exchange_loop(exchange_name: str, config: dict) -> None:
             logger.info(
                 f"{prefix} Price=${snap.last_price:,.2f} | "
                 f"Heat={heat.value:+.4f} | Edge={heat.edge:.4f} | {dir_str} | "
-                f"Balance=${balance:.2f} | "
+                f"Balance={balance:.4f} {config.get('margin_currency', 'USDT')} | "
                 f"Signals: " + " ".join(
                     f"{k.split('_')[0]}={v:+.2f}" for k, v in heat.individual.items()
                 )

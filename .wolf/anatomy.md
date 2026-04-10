@@ -1,7 +1,7 @@
 # anatomy.md
 
-> Auto-maintained by OpenWolf. Last scanned: 2026-04-09T09:49:35.861Z
-> Files: 33 tracked | Anatomy hits: 0 | Misses: 0
+> Auto-maintained by OpenWolf. Last scanned: 2026-04-10T03:03:11.795Z
+> Files: 36 tracked | Anatomy hits: 0 | Misses: 0
 
 ## ../../../.claude/projects/-home-kanderson-scm-kahu-claude-trading/memory/
 
@@ -15,7 +15,7 @@
 ## ./
 
 - `.gitignore` — Git ignore rules (~140 tok)
-- `main.py` — setup_logging, build_exchange, build_strategies, run_exchange_loop (~1782 tok)
+- `main.py` — setup_logging, build_exchange, build_strategies, run_exchange_loop (~1793 tok)
 - `requirements.txt` — Python dependencies (~30 tok)
 
 ## .claude/rules/
@@ -31,12 +31,15 @@
 
 ## bot/engine/
 
-- `executor.py` — TradeExecutor: execute (~7139 tok)
+- `executor.py` — TradeExecutor: execute (~8649 tok)
 - `heat_index.py` — class: update, reset (~1000 tok)
+- `risk.py` — RiskManager: check, record_trade, is_halted, session_stats (~1166 tok)
+- `sizer.py` — PositionSizer: leverage, position_size (~791 tok)
 
 ## bot/exchanges/
 
 - `bitmex.py` — BitMEXExchange: fetch_ohlcv, fetch_orderbook, fetch_ticker, fetch_funding_rate + 6 more (~814 tok)
+- `okx.py` — OKXExchange: fetch_ohlcv, fetch_orderbook, fetch_ticker, fetch_funding_rate + 6 more (~893 tok)
 
 ## bot/strategies/
 
@@ -54,7 +57,7 @@
 ## deploy/
 
 - `CLAUDE.md` — kahu-trading Bot Runtime (~392 tok)
-- `config.yaml` — kahu-trading — MEDIUM-FREQUENCY TEST CONFIG v8 (~923 tok)
+- `config.yaml` — kahu-trading — MEDIUM-FREQUENCY TEST CONFIG v14 (~1784 tok)
 - `docker-compose.yml` — Docker Compose services (~212 tok)
 - `start.sh` — Bot launcher — run this from the deploy/ directory. (~446 tok)
 

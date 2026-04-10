@@ -1,4 +1,5 @@
 from datetime import date
+from typing import Optional
 from loguru import logger
 from bot.exchanges.base import BaseExchange
 
@@ -19,6 +20,10 @@ class RiskManager:
         self.exchange = exchange
         self.symbol = symbol
 
+        # In test mode, seed day-start balance from config so drawdown gate works
+        self._test_mode = config.get("test_mode", False)
+        self._test_starting_balance = config.get("test_starting_balance", 0.0) if self._test_mode else None
+
         self._day_start_balance: float = 0.0
         self._session_date: date = date.min
         self._halted: bool = False
@@ -32,18 +37,25 @@ class RiskManager:
             self._halted = False
             self._trades_today = 0
             self._pnl_today = 0.0
-            try:
-                self._day_start_balance = self.exchange.fetch_balance()
+            if self._test_starting_balance is not None:
+                self._day_start_balance = self._test_starting_balance
                 logger.info(
-                    f"New trading day {today} | Start balance: {self._day_start_balance:.4f}"
+                    f"New trading day {today} | Start balance (test): {self._day_start_balance:.4f}"
                 )
-            except Exception as e:
-                logger.error(f"Failed to fetch start-of-day balance: {e}")
+            else:
+                try:
+                    self._day_start_balance = self.exchange.fetch_balance()
+                    logger.info(
+                        f"New trading day {today} | Start balance: {self._day_start_balance:.4f}"
+                    )
+                except Exception as e:
+                    logger.error(f"Failed to fetch start-of-day balance: {e}")
 
-    def check(self) -> bool:
+    def check(self, current_balance: Optional[float] = None) -> bool:
         """
         Returns True if trading is allowed, False if halted.
         Call this before every trade attempt.
+        In test mode, pass current_balance directly to avoid hitting the exchange.
         """
         self._refresh_day()
 
@@ -54,11 +66,14 @@ class RiskManager:
             logger.warning("Day-start balance is zero, cannot evaluate drawdown")
             return True
 
-        try:
-            current = self.exchange.fetch_balance()
-        except Exception as e:
-            logger.error(f"Risk balance check failed: {e}")
-            return False
+        if current_balance is not None:
+            current = current_balance
+        else:
+            try:
+                current = self.exchange.fetch_balance()
+            except Exception as e:
+                logger.error(f"Risk balance check failed: {e}")
+                return False
 
         drawdown = (self._day_start_balance - current) / self._day_start_balance
 

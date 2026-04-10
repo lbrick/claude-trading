@@ -175,3 +175,87 @@
 
 | Time | Action | File(s) | Outcome | ~Tokens |
 |------|--------|---------|---------|--------|
+| 21:54 | Edited bot/engine/executor.py | 15→15 lines | ~206 |
+| 21:55 | Edited deploy/config.yaml | 8→13 lines | ~262 |
+| 21:55 | Edited deploy/config.yaml | 2→2 lines | ~34 |
+| 10:00 | v9: Fixed EMA streak double-lock bug — streak reset every cycle when heat<threshold, gate always failed | executor.py | fixed | ~400 |
+| 10:00 | v9: Lowered min_edge_to_trade 0.22→0.18 — heat equilibrium in trending markets is ~0.19 | config.yaml | fixed | ~200 |
+| 10:00 | v9: First trade fired at 09:58 — LONG $71,454 with 4x lev, entry after streak fix | executor.py | trade active | ~100 |
+| 10:40 | Observation: OB/volume signals holding position open despite price declining — heat stays 0.28-0.32 while price remains $100+ below entry for 40min | heat_index.py | ongoing monitoring | ~200 |
+| 22:48 | Edited deploy/config.yaml | 4→4 lines | ~31 |
+| 22:48 | Edited deploy/config.yaml | XBTUSD() → margined() | ~78 |
+| 22:48 | Edited bot/exchanges/okx.py | modified fetch_balance() | ~53 |
+| 22:48 | Edited bot/engine/sizer.py | modified __init__() | ~108 |
+| 22:49 | Edited bot/engine/sizer.py | expanded (+6 lines) | ~194 |
+| 22:49 | Edited bot/engine/executor.py | 1→3 lines | ~56 |
+| 22:49 | Edited bot/engine/executor.py | "Starting balance: ${self." → "Starting balance: {self._" | ~24 |
+| 22:49 | Edited bot/engine/executor.py | 4→4 lines | ~41 |
+| 22:49 | Edited bot/engine/executor.py | 34→33 lines | ~438 |
+| 22:50 | Edited main.py | "Balance=${balance:.2f} | " → "Balance={balance:.4f} {co" | ~24 |
+| 10:50 | v9: Switched to BTC-margined (BTC/USD:BTC). Balance 0.2 BTC. Sizer fixed for BTC balance (risk_amount*price for USD conversion) | okx.py, sizer.py, executor.py, config.yaml | running | ~500 |
+| 12:01 | 30-min check: v9 BTC-margined, 3 trades 0W/3L -1.0% — all edge_fade exits in choppy range $71,100-$71,200. Chop cooldown triggered. Bot healthy. | executor.py | monitoring | ~200 |
+| 00:03 | Session end: 13 writes across 5 files (executor.py, config.yaml, okx.py, sizer.py, main.py) | 7 reads | ~13058 tok |
+| 00:33 | Edited bot/engine/executor.py | 3→6 lines | ~125 |
+| 00:33 | Edited bot/engine/executor.py | modified _trend_gate_ok() | ~279 |
+| 00:33 | Edited deploy/config.yaml | inline fix | ~14 |
+| 00:33 | Edited deploy/config.yaml | 4→8 lines | ~173 |
+| 12:33 | v9 stopped: 4 trades 0W/4L -1.8% — all weak-EMA entries (ema=-0.26 to -0.29) in choppy market. v10 adds min_ema_strength_to_trade=0.30 gate | executor.py, config.yaml | fixed, v10 running | ~300 |
+| 08:01 | Session end: 17 writes across 5 files (executor.py, config.yaml, okx.py, sizer.py, main.py) | 7 reads | ~13717 tok |
+| 08:04 | Edited bot/engine/executor.py | 3→7 lines | ~156 |
+| 08:04 | Edited bot/engine/executor.py | modified _trend_gate_ok() | ~286 |
+| 08:04 | Edited deploy/config.yaml | inline fix | ~14 |
+| 08:04 | Edited deploy/config.yaml | 1→5 lines | ~98 |
+| 20:04 | v10 stopped: 22 trades 5W/17L -4.6% — RSI overbought entries (rsi=-0.47 to -0.14) while LONG caused 6+ SL losses. v11 adds max_opposing_rsi=0.15 gate | executor.py, config.yaml | v11 running | ~400 |
+| 08:05 | Session end: 21 writes across 5 files (executor.py, config.yaml, okx.py, sizer.py, main.py) | 7 reads | ~14590 tok |
+
+## Session: 2026-04-09 08:08
+
+| Time | Action | File(s) | Outcome | ~Tokens |
+|------|--------|---------|---------|--------|
+| 10:16 | Edited bot/engine/risk.py | modified __init__() | ~186 |
+| 10:16 | Edited bot/engine/risk.py | modified info() | ~189 |
+| 10:16 | Edited bot/engine/executor.py | expanded (+6 lines) | ~219 |
+| 10:16 | Edited bot/engine/executor.py | expanded (+10 lines) | ~352 |
+| 10:16 | Edited bot/engine/executor.py | expanded (+10 lines) | ~186 |
+| 10:17 | Edited bot/engine/executor.py | 3→3 lines | ~76 |
+| 10:17 | Edited bot/engine/executor.py | inline fix | ~11 |
+| 10:17 | Edited bot/engine/executor.py | expanded (+8 lines) | ~176 |
+| 10:17 | Edited bot/engine/executor.py | 6→8 lines | ~105 |
+| 10:17 | Edited deploy/config.yaml | expanded (+10 lines) | ~227 |
+| 10:17 | Edited deploy/config.yaml | 2→2 lines | ~48 |
+| 22:18 | Launched v12: 3 fixes — post-TP heat reset gate, BE trail +0.32% profit, RiskManager test balance bug | executor.py, risk.py, config.yaml | v12 running |
+| 10:19 | Session end: 11 writes across 3 files (risk.py, executor.py, config.yaml) | 2 reads | ~9595 tok |
+| 10:27 | Edited bot/engine/risk.py | added 1 import(s) | ~36 |
+| 10:27 | Edited bot/engine/risk.py | modified check() | ~230 |
+| 10:27 | Edited bot/engine/executor.py | modified check() | ~42 |
+| 10:31 | Session end: 14 writes across 3 files (risk.py, executor.py, config.yaml) | 2 reads | ~9903 tok |
+| 10:32 | Session end: 14 writes across 3 files (risk.py, executor.py, config.yaml) | 2 reads | ~9903 tok |
+| 11:07 | Session end: 14 writes across 3 files (risk.py, executor.py, config.yaml) | 2 reads | ~9903 tok |
+| 11:33 | Edited bot/engine/executor.py | hit() → based() | ~174 |
+| 11:33 | Edited bot/engine/executor.py | removed 13 lines | ~39 |
+| 11:34 | Edited bot/engine/executor.py | 9→10 lines | ~182 |
+| 11:34 | Edited bot/engine/executor.py | 7→7 lines | ~107 |
+| 11:34 | Edited bot/engine/executor.py | 2→1 lines | ~24 |
+| 11:34 | Edited deploy/config.yaml | inline fix | ~14 |
+| 11:34 | Edited deploy/config.yaml | expanded (+6 lines) | ~171 |
+| 12:55 | Session end: 21 writes across 3 files (risk.py, executor.py, config.yaml) | 2 reads | ~10614 tok |
+| 12:57 | Session end: 21 writes across 3 files (risk.py, executor.py, config.yaml) | 2 reads | ~10614 tok |
+| 13:02 | Session end: 21 writes across 3 files (risk.py, executor.py, config.yaml) | 2 reads | ~10614 tok |
+| 13:32 | Session end: 21 writes across 3 files (risk.py, executor.py, config.yaml) | 2 reads | ~10614 tok |
+| 14:02 | Session end: 21 writes across 3 files (risk.py, executor.py, config.yaml) | 2 reads | ~10614 tok |
+| 14:32 | Session end: 21 writes across 3 files (risk.py, executor.py, config.yaml) | 2 reads | ~10614 tok |
+| 15:02 | Edited bot/engine/executor.py | 4→8 lines | ~182 |
+| 15:02 | Edited bot/engine/executor.py | expanded (+14 lines) | ~269 |
+| 15:02 | Edited deploy/config.yaml | inline fix | ~14 |
+| 15:03 | Edited deploy/config.yaml | 1→6 lines | ~99 |
+| 15:03 | Edited deploy/config.yaml | expanded (+6 lines) | ~137 |
+| 15:47 | Session end: 26 writes across 3 files (risk.py, executor.py, config.yaml) | 2 reads | ~11807 tok |
+| 15:49 | Session end: 26 writes across 3 files (risk.py, executor.py, config.yaml) | 2 reads | ~11807 tok |
+| 16:02 | Session end: 26 writes across 3 files (risk.py, executor.py, config.yaml) | 2 reads | ~11807 tok |
+| 16:32 | Session end: 26 writes across 3 files (risk.py, executor.py, config.yaml) | 2 reads | ~11807 tok |
+| 17:02 | Session end: 26 writes across 3 files (risk.py, executor.py, config.yaml) | 2 reads | ~11807 tok |
+
+## Session: 2026-04-10 17:34
+
+| Time | Action | File(s) | Outcome | ~Tokens |
+|------|--------|---------|---------|--------|

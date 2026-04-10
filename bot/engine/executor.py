@@ -53,9 +53,22 @@ class TradeExecutor:
         self.tp_mult = config["risk"]["take_profit_multiplier"]
         self.max_loss_pct = config["risk"]["max_loss_per_trade"]
         self.test_mode = config.get("test_mode", False)
+        self.margin_currency = config.get("margin_currency", "USDT")
+        self._bal_sym = "BTC" if self.margin_currency == "BTC" else "$"
         # Min edge to stay in a position — exit early if conviction drops below this
         hi_cfg = config.get("heat_index", {})
         self.min_edge_to_hold = hi_cfg.get("min_edge_to_hold", 0.05)
+        # v10: EMA must show meaningful trend conviction before entry.
+        # Prevents entries when heat is driven by OB/volume noise, not EMA trend.
+        self._min_ema_strength = float(hi_cfg.get("min_ema_strength_to_trade", 0.0))
+        # v11: RSI must not strongly oppose entry direction.
+        # e.g. entering LONG when RSI is deeply overbought (score < -0.15) = exhaustion trap.
+        # max_opposing_rsi=0.15 means block if |rsi opposes direction| > 0.15
+        self._max_opposing_rsi = float(hi_cfg.get("max_opposing_rsi", 0.0))
+        # v14: Volume delta must not strongly oppose entry direction.
+        # LONG + volume_delta < -threshold = sustained selling pressure, buyers absent.
+        # SHORT + volume_delta > +threshold = sustained buying pressure, sellers absent.
+        self._max_opposing_volume = float(hi_cfg.get("max_opposing_volume", 0.0))
 
         # Live-mode state
         self._active_sl_order: Optional[str] = None
@@ -104,11 +117,19 @@ class TradeExecutor:
         self._ema_confirm_cycles: int = int(loop_cfg.get("ema_confirm_cycles", 2))
         self._ema_direction_streak: int = 0   # +N = N bullish cycles, -N = N bearish
 
+        # v12/v13: Post-TP cooldown gate — after a TP exit, block re-entry in the same
+        # direction for POST_TP_COOLDOWN_SECS. Prevents chasing a local high/low right
+        # after a TP hit before the EMA has had time to reflect a potential reversal.
+        # Time-based (not heat-reset) so it releases after a fixed window regardless of
+        # trend strength — avoids locking out genuine continuation entries indefinitely.
+        self._post_tp_direction: Optional[int] = None   # direction of last TP exit
+        self._post_tp_lockout_until: float = 0.0         # epoch time cooldown expires
+
         if self.test_mode:
             logger.info(
                 f"[TEST MODE] TradeExecutor running in TEST MODE — "
                 f"no real orders will be placed | "
-                f"Starting balance: ${self._test_balance:.2f}"
+                f"Starting balance: {self._test_balance:.4f} {self.margin_currency}"
             )
 
     # ── Main loop entry point ────────────────────────────────────
@@ -209,12 +230,8 @@ class TradeExecutor:
 
         # ── Entry gates ───────────────────────────────────────────
 
-        # No signal
-        if heat.direction == 0:
-            self._ema_direction_streak = 0
-            return
-
-        # v6: Track EMA streak — update every cycle regardless of other gates
+        # v8-fix: Track EMA streak BEFORE direction check — streak must build while heat
+        # is below threshold, otherwise we can never satisfy the confirmation gate
         ema_score = heat.individual.get("ema_momentum", 0.0)
         if ema_score > 0.05:
             self._ema_direction_streak = max(1, self._ema_direction_streak + 1)
@@ -222,6 +239,10 @@ class TradeExecutor:
             self._ema_direction_streak = min(-1, self._ema_direction_streak - 1)
         else:
             self._ema_direction_streak = 0
+
+        # No signal (heat below threshold) — don't reset streak, it's still building
+        if heat.direction == 0:
+            return
 
         now = time.time()
 
@@ -250,11 +271,64 @@ class TradeExecutor:
             )
             return
 
-        # v4 gate 4: Context trend gate — only trade in direction of higher timeframe trend
+        # v13 gate 4: Post-TP cooldown gate — block same-direction re-entry for 240s
+        # after a TP exit. Gives the 5m EMA time to reflect a potential reversal.
+        # Time-based so it always releases; avoids indefinite lockout in strong trends.
+        if self._post_tp_direction == heat.direction and now < self._post_tp_lockout_until:
+            remaining = self._post_tp_lockout_until - now
+            logger.debug(
+                f"[TEST] POST-TP COOLDOWN — {remaining:.0f}s until same-direction re-entry allowed "
+                f"after TP {'LONG' if heat.direction==1 else 'SHORT'}"
+            )
+            return
+
+        # v10 gate 5: EMA strength gate — primary trend must show meaningful conviction.
+        # Prevents entries when heat crosses threshold via OB/volume noise while EMA is weak.
+        if self._min_ema_strength > 0:
+            ema_score = heat.individual.get("ema_momentum", 0.0)
+            ema_aligned = (heat.direction == 1 and ema_score >= self._min_ema_strength) or \
+                          (heat.direction == -1 and ema_score <= -self._min_ema_strength)
+            if not ema_aligned:
+                logger.debug(
+                    f"[TEST] EMA STRENGTH — ema={ema_score:+.3f} "
+                    f"need {'≥' if heat.direction==1 else '≤'}"
+                    f"{'+' if heat.direction==1 else '-'}{self._min_ema_strength:.2f}, skipping entry"
+                )
+                return
+
+        # v11 gate 5: RSI opposition gate — block entries where RSI strongly predicts reversal.
+        # LONG entry + overbought RSI (rsi_score < -threshold) = exhaustion trap.
+        # SHORT entry + oversold RSI (rsi_score > +threshold) = bounce trap.
+        if self._max_opposing_rsi > 0:
+            rsi_score = heat.individual.get("rsi_reversion", 0.0)
+            rsi_opposing = (heat.direction == 1 and rsi_score < -self._max_opposing_rsi) or \
+                           (heat.direction == -1 and rsi_score > self._max_opposing_rsi)
+            if rsi_opposing:
+                logger.debug(
+                    f"[TEST] RSI OPPOSE — rsi={rsi_score:+.3f} opposes "
+                    f"{'LONG' if heat.direction==1 else 'SHORT'} by >{self._max_opposing_rsi:.2f}, skipping entry"
+                )
+                return
+
+        # v14 gate 6: Volume alignment gate — block entries where actual buying/selling
+        # pressure strongly opposes the EMA direction. volume_delta < -threshold on a
+        # LONG = buyers absent, trend is unsupported. Same pattern as the RSI gate.
+        if self._max_opposing_volume > 0:
+            vol_score = heat.individual.get("volume_delta", 0.0)
+            vol_opposing = (heat.direction == 1 and vol_score < -self._max_opposing_volume) or \
+                           (heat.direction == -1 and vol_score > self._max_opposing_volume)
+            if vol_opposing:
+                logger.debug(
+                    f"[TEST] VOLUME OPPOSE — vol={vol_score:+.3f} opposes "
+                    f"{'LONG' if heat.direction==1 else 'SHORT'} by >{self._max_opposing_volume:.2f}, skipping entry"
+                )
+                return
+
+        # v4 gate 7: Context trend gate — only trade in direction of higher timeframe trend
         if not self._trend_gate_ok(snap, heat.direction):
             return
 
-        if not self.risk.check():
+        if not self.risk.check(self._test_balance):
             logger.warning("[TEST] Risk gate CLOSED — skipping test trade")
             return
 
@@ -275,6 +349,7 @@ class TradeExecutor:
         self._test_size = size
         self._entry_price = entry_price
         self._position_side = heat.direction
+        self._post_tp_direction = None   # clear on entry — gate served its purpose
         self._calc_sl_tp(side, entry_price, leverage)
         self._test_trades += 1
 
@@ -284,7 +359,7 @@ class TradeExecutor:
             f"size={size:.4f} BTC | lev={leverage}x | "
             f"SL=${self._sl_price:,.2f} TP=${self._tp_price:,.2f} | "
             f"heat={heat.value:+.4f} edge={heat.edge:.4f} | "
-            f"balance=${self._test_balance:.2f}"
+            f"balance={self._test_balance:.4f} {self.margin_currency}"
         )
         logger.debug(
             f"[TEST] Signals at entry: "
@@ -349,10 +424,10 @@ class TradeExecutor:
         total_fee_pct = MAKER_FEE * self._test_leverage + fee * self._test_leverage
         net_pnl_pct = (raw_pnl_pct - total_fee_pct) * 100
 
-        pnl_usd = self._test_balance * (net_pnl_pct / 100)
-        self._test_balance = max(0.0, self._test_balance + pnl_usd)
+        pnl = self._test_balance * (net_pnl_pct / 100)
+        self._test_balance = max(0.0, self._test_balance + pnl)
 
-        if pnl_usd > 0:
+        if pnl > 0:
             self._test_wins += 1
             self._consecutive_losses = 0
         else:
@@ -366,23 +441,30 @@ class TradeExecutor:
 
         win_rate = (self._test_wins / self._test_trades * 100) if self._test_trades > 0 else 0
         total_return = (self._test_balance - self._test_starting_balance) / self._test_starting_balance * 100
-        fee_cost = (MAKER_FEE + fee) * self._test_leverage * self._test_balance  # approx fee in USD
-
+        mc = self.margin_currency
         logger.info(
             f"[TEST] ■ CLOSE {'LONG' if self._position_side==1 else 'SHORT'} ({reason}) | "
             f"entry=${self._entry_price:,.2f} → exit=${exit_price:,.2f} | "
-            f"PnL={net_pnl_pct:+.2f}% ({pnl_usd:+.2f} USD) fees≈${fee_cost:.2f} | "
-            f"balance=${self._test_balance:.2f} | "
+            f"PnL={net_pnl_pct:+.2f}% ({pnl:+.6f} {mc}) | "
+            f"balance={self._test_balance:.4f} {mc} | "
             f"session: {self._test_wins}W/{self._test_trades - self._test_wins}L "
             f"({win_rate:.0f}% WR) total={total_return:+.1f}%"
         )
+
+        # v13: Start post-TP cooldown timer on TP exits (save side before reset_state clears it)
+        if reason == "take_profit":
+            self._post_tp_direction = self._position_side
+            self._post_tp_lockout_until = time.time() + 240   # 4 cycles = 4 min
+        else:
+            self._post_tp_direction = None
+            self._post_tp_lockout_until = 0.0
 
         self.wolf.on_trade_close(
             exit_price=exit_price,
             exit_reason=reason,
             balance_after=self._test_balance,
         )
-        self.risk.record_trade(pnl_usd)
+        self.risk.record_trade(pnl)
         self._last_close_time = time.time()
         self._reset_state()
 

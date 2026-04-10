@@ -38,8 +38,8 @@ class OKXExchange(BaseExchange):
 
     def fetch_balance(self) -> float:
         balance = self.exchange.fetch_balance({"type": "swap"})
-        usdt = balance.get("USDT", {}).get("total", 0)
-        return float(usdt or 0)
+        btc = balance.get("BTC", {}).get("total", 0)
+        return float(btc or 0)
 
     def fetch_position(self, symbol: str) -> Optional[dict]:
         try:
